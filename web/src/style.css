@@ -1,0 +1,343 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --surface: #f4f6f8;
+  --text: #17212b;
+  --muted: #4d5b6a;
+  --border: #c5ced8;
+  --accent: #00607a;
+  --accent-text: #ffffff;
+  --error: #a4161a;
+  --ok-bg: #dff3e6;
+  --ok-text: #14532d;
+  --warn-bg: #fff1cc;
+  --warn-text: #5c3d00;
+  --warn-border: #b7791f;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12181f;
+    --surface: #1c252f;
+    --text: #e8edf2;
+    --muted: #a9b6c3;
+    --border: #3b4855;
+    --accent: #6fd0e8;
+    --accent-text: #06222b;
+    --error: #ff9a9e;
+    --ok-bg: #153d27;
+    --ok-text: #b7ecc9;
+    --warn-bg: #45340a;
+    --warn-text: #ffe2a3;
+    --warn-border: #d9a441;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.55 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+a {
+  color: var(--accent);
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: var(--accent-text);
+}
+.skip-link:focus {
+  left: 0;
+  z-index: 10;
+}
+
+#site-header {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+.bar,
+main,
+#site-footer {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  min-height: 3.5rem;
+}
+.brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text);
+  text-decoration: none;
+}
+nav ul {
+  display: flex;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+nav a {
+  display: block;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.375rem;
+  color: var(--text);
+  text-decoration: none;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+nav a[aria-current='page'] {
+  font-weight: 600;
+  box-shadow: inset 0 -3px 0 var(--accent);
+}
+
+main {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+  min-height: 60vh;
+}
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.9rem;
+  line-height: 1.2;
+}
+h2 {
+  margin: 2rem 0 0.5rem;
+  font-size: 1.4rem;
+  line-height: 1.3;
+}
+h3 {
+  margin: 1.75rem 0 0.5rem;
+  font-size: 1.1rem;
+}
+.lede {
+  max-width: 44rem;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+.prose p,
+.prose li {
+  max-width: 46rem;
+}
+
+form {
+  margin-top: 1.5rem;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+.field-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+input[type='text'] {
+  flex: 1 1 16rem;
+  max-width: 24rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--muted);
+  border-radius: 0.375rem;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+}
+input[aria-invalid='true'] {
+  border-color: var(--error);
+}
+button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.1rem;
+  border: 2px solid var(--accent);
+  border-radius: 0.375rem;
+  background: var(--accent);
+  color: var(--accent-text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+button.secondary {
+  background: transparent;
+  color: var(--accent);
+}
+button:hover {
+  filter: brightness(1.1);
+}
+.hint {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.925rem;
+}
+.error {
+  margin: 0.35rem 0 0;
+  color: var(--error);
+  font-weight: 600;
+}
+.error:empty {
+  display: none;
+}
+
+#results:not(:empty) {
+  margin-top: 2rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border);
+}
+.sctid {
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.concept-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.25rem 0 0.75rem;
+}
+.badge {
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.badge.active {
+  background: var(--ok-bg);
+  color: var(--ok-text);
+}
+.badge.inactive {
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  border: 1px solid var(--warn-border);
+}
+.banner,
+.notice {
+  max-width: 46rem;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid var(--warn-border);
+  border-radius: 0.25rem;
+  background: var(--warn-bg);
+  color: var(--warn-text);
+}
+.notice {
+  border-left-color: var(--muted);
+  background: var(--surface);
+  color: var(--text);
+}
+.none {
+  color: var(--muted);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+th,
+td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+thead th {
+  border-bottom: 2px solid var(--muted);
+  font-size: 0.85rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+tbody th {
+  font-weight: 600;
+}
+.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+code {
+  font: 0.9em ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  overflow-wrap: anywhere;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+.feedback {
+  margin-top: 2.5rem;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: minmax(10rem, max-content) 1fr;
+  gap: 0.35rem 1.5rem;
+  margin: 0;
+}
+.facts dt {
+  color: var(--muted);
+}
+.facts dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 34rem) {
+  .facts {
+    grid-template-columns: 1fr;
+  }
+  .facts dd {
+    margin-bottom: 0.5rem;
+  }
+}
+
+#site-footer {
+  padding-top: 1.25rem;
+  padding-bottom: 2rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+#site-footer p {
+  margin: 0 0 0.6rem;
+  max-width: 52rem;
+}

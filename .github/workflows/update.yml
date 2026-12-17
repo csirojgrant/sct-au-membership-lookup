@@ -1,0 +1,116 @@
+name: Update site
+
+# Polls the NCTS syndication feed once a day. When a new SNOMED CT-AU release appears, harvests every
+# in-scope refset and ValueSet, builds the lookup index and redeploys the site to GitHub Pages.
+
+on:
+  schedule:
+    - cron: '23 18 * * *' # daily, about 04:23 AEST
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Rebuild even if the newest feed entry has been built before
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-site
+  cancel-in-progress: false
+
+env:
+  TX_BASE_URL: ${{ vars.TX_BASE_URL }}
+  FEED_URL: ${{ vars.FEED_URL }}
+  REFSET_ECL: ${{ vars.REFSET_ECL }}
+  VS_URL_PREFIX: ${{ vars.VS_URL_PREFIX }}
+  SCT_AU_MODULE: ${{ vars.SCT_AU_MODULE }}
+  CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+  REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      build: ${{ steps.poll.outputs.build }}
+      entry_id: ${{ steps.poll.outputs.entry_id }}
+      entry_title: ${{ steps.poll.outputs.entry_title }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --prod
+      - name: Poll the feed
+        id: poll
+        run: node harvester/src/cli.ts poll ${{ inputs.force && '--force' || '' }}
+
+  build:
+    needs: poll
+    if: needs.poll.outputs.build == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    permissions:
+      contents: write # the marker commit
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      ENTRY_ID: ${{ needs.poll.outputs.entry_id }}
+      ENTRY_TITLE: ${{ needs.poll.outputs.entry_title }}
+    steps:
+      - name: Note the start time
+        run: echo "RUN_STARTED=$(date +%s)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      - name: Record the trigger entry
+        run: node harvester/src/cli.ts trigger --entry-id "$ENTRY_ID" --entry-title "$ENTRY_TITLE"
+      - name: Harvest refsets and ValueSets
+        run: node harvester/src/cli.ts harvest
+      - name: Build the index
+        run: node harvester/src/cli.ts build-index --out web/public/data
+      - name: Build the site
+        run: pnpm build
+        env:
+          VITE_REPO_URL: ${{ env.REPO_URL }}
+      - name: Check the site size
+        run: node harvester/src/cli.ts check-size web/dist
+
+      # Any failure above stops the job here: no deploy, and the marker stays as it was,
+      # so the next poll retries the same feed entry.
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: web/dist
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v5
+
+      - name: Commit the marker
+        run: |
+          node harvester/src/cli.ts mark
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .harvest/last-entry-id
+          if git diff --cached --quiet; then
+            echo "Marker unchanged."
+          else
+            git commit -m "Record build for $ENTRY_TITLE"
+            git pull --rebase
+            git push
+          fi
+      - name: Job summary
+        if: always() && hashFiles('web/dist/data/meta.json') != ''
+        run: node harvester/src/cli.ts summary

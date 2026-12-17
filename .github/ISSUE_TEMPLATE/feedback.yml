@@ -1,0 +1,25 @@
+name: Was this useful?
+description: Tell us whether the concept membership lookup helped, and what would make it better.
+title: "Feedback: "
+labels: [feedback]
+body:
+  - type: dropdown
+    id: useful
+    attributes:
+      label: Was the lookup useful?
+      options:
+        - "Yes"
+        - Partly
+        - "No"
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: What were you trying to do?
+      description: For example, checking whether a medicine is in a refset before using it in software.
+  - type: textarea
+    id: improve
+    attributes:
+      label: What was missing or wrong?
+      description: If a result looked wrong, include the concept identifier and what you expected.

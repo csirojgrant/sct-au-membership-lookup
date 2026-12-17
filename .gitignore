@@ -1,0 +1,8 @@
+node_modules/
+# Harvested data is never committed (U6): it ships only in the Pages artifact.
+work/
+web/public/data/
+web/dist/
+test-results/
+playwright-report/
+.env

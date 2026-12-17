@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About · SCT-AU and AMT tools</title>
+    <meta name="description" content="Data source, harvest date, licence notice and limitations of the SCT-AU and AMT concept membership lookup." />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header id="site-header"></header>
+    <main id="main" class="prose">
+      <h1>About</h1>
+      <p class="lede">
+        This site answers one question about a SNOMED CT-AU (SCT-AU) or Australian Medicines Terminology (AMT) concept:
+        which reference sets and NCTS ValueSets contain it.
+      </p>
+
+      <h2>Harvest</h2>
+      <dl id="harvest-facts" class="facts"><dt>Harvest date</dt><dd>Loading…</dd></dl>
+
+      <h2>Data source</h2>
+      <p>
+        No FHIR terminology operation answers “which sets contain this code”, so the answer is worked out once per
+        release and published as static files. When a new SNOMED CT-AU release appears in the
+        <a href="https://www.healthterminologies.gov.au/">National Clinical Terminology Service (NCTS)</a>
+        syndication feed, an automated build expands every in-scope set from a public FHIR terminology server that
+        carries NCTS content (<span id="endpoint">see below</span>) and rebuilds this site. Your browser only ever
+        reads those prebuilt files; nothing you enter is sent to a server.
+      </p>
+      <ul>
+        <li><strong>Reference sets:</strong> every simple-type reference set in the SCT-AU edition, which includes AMT. Inactive members are included.</li>
+        <li><strong>ValueSets:</strong> the latest version of every ValueSet published by NCTS
+          (canonical URLs starting with <code>https://healthterminologies.gov.au/fhir/ValueSet/</code>).</li>
+      </ul>
+
+      <h2>Limitations</h2>
+      <ul>
+        <li>Only the most recent harvest is shown. There is no history and no comparison between releases.</li>
+        <li>The harvest takes whatever the terminology server is serving at the time. The release named in the footer
+          is the feed entry that started the build; it is shown for information and is not checked against the content.</li>
+        <li>Only SNOMED CT codes are indexed. Codes that a ValueSet draws from other code systems are counted in its
+          size but cannot be looked up.</li>
+        <li>Map, language and association reference sets, and ValueSets from other publishers such as HL7 Australia,
+          are not included.</li>
+        <li>A concept that is in no harvested set is not in the index, so the site cannot tell a valid concept with
+          no memberships from an identifier that does not exist. Use the Shrimp link on the result to check.</li>
+        <li>The name shown for a concept is the display term the terminology server returned for it.</li>
+      </ul>
+
+      <h2>Sets that could not be expanded</h2>
+      <div id="failures"><p>Loading…</p></div>
+
+      <h2>Licence</h2>
+      <p id="licence"></p>
+      <p>
+        SNOMED CT-AU and the Australian Medicines Terminology are published by the Australian Digital Health Agency
+        through the National Clinical Terminology Service. Use of this content is subject to the
+        <a href="https://www.healthterminologies.gov.au/access-clinical-terminology/access-snomed-ct-au/">SNOMED CT-AU licence terms</a>.
+        This site is an example tool and is not an NCTS service.
+      </p>
+    </main>
+    <footer id="site-footer"></footer>
+    <script type="module" src="./src/about.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Concept membership lookup · SCT-AU and AMT tools</title>
+    <meta name="description" content="Find every SNOMED CT-AU reference set and NCTS ValueSet that contains a SNOMED CT-AU or AMT concept." />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header id="site-header"></header>
+    <main id="main">
+      <h1>Concept membership lookup</h1>
+      <p class="lede">
+        Enter a SNOMED CT-AU or AMT concept identifier to see every reference set and NCTS ValueSet that contains it.
+      </p>
+
+      <form id="lookup-form" novalidate>
+        <label for="code">Concept identifier (SCTID)</label>
+        <div class="field-row">
+          <input id="code" name="code" type="text" inputmode="numeric" autocomplete="off" spellcheck="false"
+                 maxlength="40" aria-describedby="code-hint code-error" />
+          <button type="submit">Look up</button>
+        </div>
+        <p id="code-hint" class="hint">Digits only, for example 933477721000036102.</p>
+        <p id="code-error" class="error" role="alert"></p>
+      </form>
+
+      <p id="status" class="sr-only" role="status"></p>
+      <section id="results" aria-label="Lookup results"></section>
+
+      <p id="feedback" class="feedback" hidden>
+        <a id="feedback-link" href="#">Was this useful? Tell us</a>
+      </p>
+    </main>
+    <footer id="site-footer"></footer>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

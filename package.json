@@ -1,0 +1,30 @@
+{
+  "name": "sct-au-membership-lookup",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "harvester": "node harvester/src/cli.ts",
+    "fixtures:data": "node harvester/src/cli.ts fixture-data --out web/public/data",
+    "fixtures:record": "node harvester/scripts/record-fixtures.ts",
+    "dev": "pnpm fixtures:data && vite web",
+    "build": "vite build web",
+    "preview": "vite preview web",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vitest": "^2.1.0"
+  }
+}

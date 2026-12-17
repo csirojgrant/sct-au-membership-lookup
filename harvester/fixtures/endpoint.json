@@ -1,0 +1,3319 @@
+{
+ "sctVersion": "http://snomed.info/sct/32506021000036107/version/20261130",
+ "expansions": {
+  "http://snomed.info/sct/32506021000036107?fhir_vs=ecl/%3C%20446609009": {
+   "contains": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933600531000036100",
+     "display": "Australian emergency department principal diagnosis reference set for ED funding"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1050951000168102",
+     "display": "Schedule 8 medications reference set"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "929360031000036100",
+     "display": "Trade product unit of use reference set"
+    }
+   ]
+  },
+  "http://snomed.info/sct/32506021000036107?fhir_vs=refset/1050951000168102": {
+   "contains": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933879941000036106",
+     "display": "1753 Animal Tsunami 28% dried herb for vaporisation"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933879951000036109",
+     "display": "1753 Animal Tsunami 28% dried herb for vaporisation, 15 g"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933879961000036107",
+     "display": "1753 Animal Tsunami 28% dried herb for vaporisation, 15 g, jar"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933879971000036104",
+     "display": "1753 Mimosa 26% dried herb for vaporisation"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933879981000036102",
+     "display": "1753 Mimosa 26% dried herb for vaporisation, 15 g"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933879991000036100",
+     "display": "1753 Mimosa 26% dried herb for vaporisation, 15 g, jar"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933880001000036109",
+     "display": "1753 Orange Creamsicle 26% dried herb for vaporisation"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933880011000036106",
+     "display": "1753 Orange Creamsicle 26% dried herb for vaporisation, 15 g"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933880021000036104",
+     "display": "1753 Orange Creamsicle 26% dried herb for vaporisation, 15 g, jar"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744541000168102",
+     "display": "Abstral 100 microgram sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744561000168103",
+     "display": "Abstral 100 microgram sublingual tablet, 10"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744571000168109",
+     "display": "Abstral 100 microgram sublingual tablet, 10, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744591000168105",
+     "display": "Abstral 100 microgram sublingual tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744601000168103",
+     "display": "Abstral 100 microgram sublingual tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744621000168107",
+     "display": "Abstral 200 microgram sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744641000168101",
+     "display": "Abstral 200 microgram sublingual tablet, 10"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744651000168104",
+     "display": "Abstral 200 microgram sublingual tablet, 10, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744671000168108",
+     "display": "Abstral 200 microgram sublingual tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744681000168106",
+     "display": "Abstral 200 microgram sublingual tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744701000168109",
+     "display": "Abstral 300 microgram sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744721000168100",
+     "display": "Abstral 300 microgram sublingual tablet, 10"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744731000168102",
+     "display": "Abstral 300 microgram sublingual tablet, 10, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744751000168108",
+     "display": "Abstral 300 microgram sublingual tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744761000168105",
+     "display": "Abstral 300 microgram sublingual tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744781000168101",
+     "display": "Abstral 400 microgram sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744801000168102",
+     "display": "Abstral 400 microgram sublingual tablet, 10"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744811000168104",
+     "display": "Abstral 400 microgram sublingual tablet, 10, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744831000168109",
+     "display": "Abstral 400 microgram sublingual tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744841000168100",
+     "display": "Abstral 400 microgram sublingual tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744861000168101",
+     "display": "Abstral 600 microgram sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744881000168105",
+     "display": "Abstral 600 microgram sublingual tablet, 10"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744891000168108",
+     "display": "Abstral 600 microgram sublingual tablet, 10, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744911000168105",
+     "display": "Abstral 600 microgram sublingual tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744921000168103",
+     "display": "Abstral 600 microgram sublingual tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744941000168109",
+     "display": "Abstral 800 microgram sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744961000168108",
+     "display": "Abstral 800 microgram sublingual tablet, 10"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744971000168102",
+     "display": "Abstral 800 microgram sublingual tablet, 10, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744991000168101",
+     "display": "Abstral 800 microgram sublingual tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "745001000168107",
+     "display": "Abstral 800 microgram sublingual tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "835541000168102",
+     "display": "Actacode Linctus 5 mg/mL oral liquid"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "835551000168100",
+     "display": "Actacode Linctus 5 mg/mL oral liquid, 100 mL"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "835561000168103",
+     "display": "Actacode Linctus 5 mg/mL oral liquid, 100 mL, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721131000168104",
+     "display": "Actavanz 20 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721141000168108",
+     "display": "Actavanz 20 mg capsule, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721151000168105",
+     "display": "Actavanz 20 mg capsule, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721221000168106",
+     "display": "Actavanz 30 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721231000168109",
+     "display": "Actavanz 30 mg capsule, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721241000168100",
+     "display": "Actavanz 30 mg capsule, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721251000168103",
+     "display": "Actavanz 40 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721261000168101",
+     "display": "Actavanz 40 mg capsule, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721271000168107",
+     "display": "Actavanz 40 mg capsule, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721281000168105",
+     "display": "Actavanz 50 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721291000168108",
+     "display": "Actavanz 50 mg capsule, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721301000168109",
+     "display": "Actavanz 50 mg capsule, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721311000168107",
+     "display": "Actavanz 60 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721321000168100",
+     "display": "Actavanz 60 mg capsule, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721331000168102",
+     "display": "Actavanz 60 mg capsule, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721341000168106",
+     "display": "Actavanz 70 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721351000168108",
+     "display": "Actavanz 70 mg capsule, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721361000168105",
+     "display": "Actavanz 70 mg capsule, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34079011000036109",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053401000168101",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053411000168103",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34404011000036108",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 3"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34829011000036109",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 3, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933205911000036108",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933216241000036108",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053371000168104",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053381000168101",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "29371000036106",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 9"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "31501000036109",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 9, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34080011000036109",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054171000168104",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054181000168101",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34405011000036107",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 3"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34830011000036100",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 3, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933205931000036104",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933216191000036108",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054141000168106",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054151000168108",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "29391000036105",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 9"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "31511000036106",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 9, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34075011000036107",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053311000168107",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053321000168100",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34400011000036103",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 3"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34825011000036107",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 3, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933205831000036109",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933216201000036105",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053271000168107",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053281000168105",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "29291000036101",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 9"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "31461000036109",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 9, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34076011000036100",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053711000168108",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053721000168101",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34401011000036105",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 3"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34826011000036100",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 3, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933205851000036101",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933216211000036107",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053671000168109",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053681000168107",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "29311000036100",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 9"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "31471000036101",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 9, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34077011000036102",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053811000168100",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053821000168107",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34402011000036104",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 3"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34827011000036102",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 3, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933205871000036106",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933216221000036100",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053771000168100",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053781000168102",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "29331000036109",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 9"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "31481000036104",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 9, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34078011000036101",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053491000168107",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053501000168100",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34403011000036106",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 3"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "34828011000036101",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 3, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933477721000036102",
+     "display": "Oxycodone (WGR) 5 mg tablet"
+    }
+   ]
+  },
+  "http://snomed.info/sct/32506021000036107?fhir_vs=refset/929360031000036100": {
+   "contains": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "764331000168108",
+     "display": "2in1 Blood Glucose Test diagnostic strip"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6373011000036101",
+     "display": "3TC 10 mg/mL oral liquid"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6029011000036103",
+     "display": "3TC 150 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7102011000036109",
+     "display": "3TC 300 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101381000168103",
+     "display": "Abacavir/Lamivudine (Mylan) tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071041000168107",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5621011000036108",
+     "display": "Abbocillin V 125 mg/5 mL oral liquid, 5 mL"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5843011000036101",
+     "display": "Abbocillin V 250 mg/5 mL oral liquid, 5 mL"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6303011000036107",
+     "display": "Abbocillin VK Filmtab 250 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6304011000036109",
+     "display": "Abbocillin VK Filmtab 500 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7232011000036101",
+     "display": "Abilify 10 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7233011000036108",
+     "display": "Abilify 15 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7234011000036105",
+     "display": "Abilify 20 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7235011000036109",
+     "display": "Abilify 30 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "687151000168101",
+     "display": "Abilify Maintena (aripiprazole 300 mg) modified release injection, 300 mg vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "686731000168105",
+     "display": "Abilify Maintena (aripiprazole 400 mg) modified release injection, 400 mg vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "686741000168101",
+     "display": "Abilify Maintena (inert substance) diluent, 2 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1793131000168106",
+     "display": "Abiraterone (Teva) 250 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1793161000168103",
+     "display": "Abiraterone (Teva) 500 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788121000168102",
+     "display": "Abrysvo (inert substance) diluent, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788111000168109",
+     "display": "Abrysvo (RSV (respiratory syncytial virus) bivalent vaccine) powder for injection, 120 microgram vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744541000168102",
+     "display": "Abstral 100 microgram sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744621000168107",
+     "display": "Abstral 200 microgram sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744701000168109",
+     "display": "Abstral 300 microgram sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744781000168101",
+     "display": "Abstral 400 microgram sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744861000168101",
+     "display": "Abstral 600 microgram sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "744941000168109",
+     "display": "Abstral 800 microgram sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "646151000168109",
+     "display": "Acam2000 (inert substance) diluent, 0.6 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1657751000168108",
+     "display": "Acamprosate (Viatris) 333 mg enteric tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1773681000168107",
+     "display": "Acamprosate (WGR) 333 mg enteric tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5244011000036107",
+     "display": "Accomin Adult Mixture oral liquid, 10 mL"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "48840011000036101",
+     "display": "Accu-Chek Active diagnostic strip"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "48835011000036109",
+     "display": "Accu-Chek Advantage II diagnostic strip"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "48846011000036103",
+     "display": "Accu-Chek Go diagnostic strip"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "48641011000036104",
+     "display": "Accu-Chek Integra diagnostic strip"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "48502011000036105",
+     "display": "Accu-Chek Performa diagnostic strip"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "4495011000036108",
+     "display": "Accupril 10 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5627011000036100",
+     "display": "Accupril 20 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5981011000036103",
+     "display": "Accupril 5 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7133011000036106",
+     "display": "Accuretic 10/12.5 tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7134011000036108",
+     "display": "Accuretic 20/12.5 tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6397011000036101",
+     "display": "Acenorm 12.5 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6045011000036102",
+     "display": "Acenorm 25 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6046011000036109",
+     "display": "Acenorm 50 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106761000036109",
+     "display": "Acetylcysteine (Link) 600 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1700321000168103",
+     "display": "Aciclovir (ARX) 200 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1700291000168106",
+     "display": "Aciclovir (ARX) 800 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6872011000036105",
+     "display": "Aciclovir (Chemmart) 200 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6615011000036102",
+     "display": "Aciclovir (GenRx) 200 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6616011000036109",
+     "display": "Aciclovir (GenRx) 800 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5741011000036104",
+     "display": "Aciclovir (Pharmacor) 200 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5985011000036101",
+     "display": "Aciclovir (Pharmacor) 800 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "735241000168101",
+     "display": "Aciclovir (Sandoz) 200 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "708541000168104",
+     "display": "Aciclovir (Sandoz) 800 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6873011000036103",
+     "display": "Aciclovir (Terry White Chemists) 200 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1663051000168105",
+     "display": "Aciclovir (Viatris) 250 mg powder for injection, 250 mg vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1663021000168102",
+     "display": "Aciclovir (Viatris) 500 mg powder for injection, 500 mg vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1770081000168105",
+     "display": "Aciclovir (WGR) 200 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1770201000168107",
+     "display": "Aciclovir (WGR) 800 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "48701000036108",
+     "display": "Aciclovir Cold Sore (Pharmacy Choice) 5% cream"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "65344011000036109",
+     "display": "Aciclovir Cold Sore (Your Pharmacy) 5% cream"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "53884011000036107",
+     "display": "Acid and Heartburn Relief (GenRx) 150 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "49441000036108",
+     "display": "Acid and Heartburn Relief (Pharmacy Choice) 150 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "53648011000036102",
+     "display": "Acid and Heartburn Relief (Terry White Chemists) 150 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "49221000036101",
+     "display": "Acid and Heartburn Relief Extra Strength (Pharmacy Choice) 300 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7612011000036106",
+     "display": "Acihexal 200 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "65637011000036109",
+     "display": "Acihexal 5% cream"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7613011000036104",
+     "display": "Acihexal 800 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6472011000036101",
+     "display": "Acimax 20 mg enteric tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "173051000036109",
+     "display": "Acitretin (Actavis) 10 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "173061000036107",
+     "display": "Acitretin (Actavis) 25 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "65695011000036108",
+     "display": "Acivir 5% cream"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "719471000168101",
+     "display": "Acivision 3% eye ointment"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "48785011000036102",
+     "display": "Aclasta 5 mg/100 mL injection, 100 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "4607011000036102",
+     "display": "Aclin 100 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5686011000036109",
+     "display": "Aclin 200 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5219011000036100",
+     "display": "Aclor 125 mg/5 mL powder for oral liquid, 5 mL"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "4610011000036100",
+     "display": "Aclor 250 mg/5 mL powder for oral liquid, 5 mL"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "65647011000036108",
+     "display": "Acnederm Foaming Wash solution"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5012011000036100",
+     "display": "Acquin 10 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6001011000036107",
+     "display": "Acquin 20 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5103011000036103",
+     "display": "Acquin 5 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007141000168107",
+     "display": "Act-Hib (Haemophilus influenzae type b conjugate (PRP-T) vaccine) powder for injection, 10 microgram vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007151000168109",
+     "display": "Act-Hib (inert substance) diluent, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "770331000168107",
+     "display": "Actair 100 IR sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "770381000168108",
+     "display": "Actair 300 IR sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "770651000168109",
+     "display": "Actair Continuation Treatment 300 IR sublingual tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721131000168104",
+     "display": "Actavanz 20 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721221000168106",
+     "display": "Actavanz 30 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721251000168103",
+     "display": "Actavanz 40 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721281000168105",
+     "display": "Actavanz 50 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721311000168107",
+     "display": "Actavanz 60 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1721341000168106",
+     "display": "Actavanz 70 mg capsule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "742691000168104",
+     "display": "Actaze 15 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "742611000168108",
+     "display": "Actaze 30 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "742741000168102",
+     "display": "Actaze 45 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "762741000168107",
+     "display": "Actemra 162 mg/0.9 mL injection, 0.9 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "54188011000036106",
+     "display": "Actifed CC Dry Cough 1 mg/mL oral liquid"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "635521000168102",
+     "display": "Actilyse (inert substance) diluent, 10 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "636731000168101",
+     "display": "Actilyse (inert substance) diluent, 50 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "699221000168105",
+     "display": "Actilyse Cathflo (alteplase 2 mg) powder for injection, 2 mg vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "699241000168104",
+     "display": "Actilyse Cathflo (inert substance) diluent, 2.2 mL ampoule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "53974011000036109",
+     "display": "Action Cold and Flu effervescent tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "48694011000036108",
+     "display": "Actisorb Plus (MAC031) 10.5 cm x 10.5 cm dressing"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6714011000036105",
+     "display": "Actonel 30 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6713011000036108",
+     "display": "Actonel 5 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "76101011000036105",
+     "display": "Actonel Once-a-Month 150 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7167011000036105",
+     "display": "Actonel Once-a-Week 35 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6849011000036101",
+     "display": "Actos 15 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6850011000036109",
+     "display": "Actos 30 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6851011000036102",
+     "display": "Actos 45 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5863011000036107",
+     "display": "Actrapid 100 units/mL injection, 10 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "5877011000036109",
+     "display": "Actrapid Penfill 100 units/mL injection, 3 mL cartridge"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6088011000036102",
+     "display": "Acyclo-V 200 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "6089011000036105",
+     "display": "Acyclo-V 800 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789181000168106",
+     "display": "Adacel injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789231000168100",
+     "display": "Adacel injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789421000168104",
+     "display": "Adacel Polio injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789501000168109",
+     "display": "Adacel Polio injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "4584011000036100",
+     "display": "Adalat 10 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933477721000036102",
+     "display": "Oxycodone (WGR) 5 mg tablet"
+    }
+   ]
+  },
+  "http://snomed.info/sct/32506021000036107?fhir_vs=refset/933600531000036100": {
+   "contains": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "73035005",
+     "display": "10q partial trisomy syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "770401007",
+     "display": "10q22.3q23.3 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "770794008",
+     "display": "11p15.4 microduplication syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "734030009",
+     "display": "12q15q21.1 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "10572007",
+     "display": "13q partial trisomy syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7586009",
+     "display": "14q partial trisomy"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "733518000",
+     "display": "16p11.2p12.2 microduplication syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "733473000",
+     "display": "16p13.3 microduplication syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "770760006",
+     "display": "16q24.1 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "734016004",
+     "display": "17p11.2 microduplication syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "733519008",
+     "display": "17q12 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "764435003",
+     "display": "17q12 microduplication syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "764440006",
+     "display": "19p13.13 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "75893003",
+     "display": "19q partial trisomy syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "766766005",
+     "display": "1p31p32 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "763061004",
+     "display": "20q11.2 microduplication syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "733520002",
+     "display": "20q13.33 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "767263007",
+     "display": "22q11.2 deletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "770756008",
+     "display": "2p13.2 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "770754006",
+     "display": "2p21 microdeletion syndrome without cystinuria"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "766816008",
+     "display": "2q23.1 microduplication syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "763062006",
+     "display": "2q33.1 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "764860006",
+     "display": "3-methylglutaconic aciduria type 7"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "733637001",
+     "display": "3-phosphoglycerate dehydrogenase deficiency infantile form"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "733636005",
+     "display": "3-phosphoglycerate dehydrogenase deficiency juvenile form"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "720756005",
+     "display": "3MC syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "726705007",
+     "display": "3q13 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "770719004",
+     "display": "3q27.3 microdeletion syndrome",
+     "inactive": true
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "733622000",
+     "display": "46,XX disorder of sex development with anorectal anomalies syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "733621007",
+     "display": "46,XX disorder of sex development with skeletal anomalies syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "763683004",
+     "display": "46,XY ovotesticular disorder of sex development"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "725045004",
+     "display": "46,XY partial gonadal dysgenesis"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "733625003",
+     "display": "48,XYYY syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "770908007",
+     "display": "49,XXXYY syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "734028007",
+     "display": "49,XYYYY syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "726706008",
+     "display": "4p16.3 microduplication syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "725289009",
+     "display": "5-amino-4-imidazole carboxamide ribosiduria"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "74008005",
+     "display": "5p partial trisomy"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "770793002",
+     "display": "5p13 microduplication syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "76447002",
+     "display": "6q partial trisomy syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1003380001",
+     "display": "6q16 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "764703002",
+     "display": "7p22.1 microduplication syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "726707004",
+     "display": "7q11.23 microduplication syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104458001",
+     "display": "8-hydroxyamoxapine measurement"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "765140006",
+     "display": "8p23.1 duplication syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "724147004",
+     "display": "8q13 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "764725008",
+     "display": "9p13 microdeletion syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "71988008",
+     "display": "Aase syndrome"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "722189006",
+     "display": "Abatacept therapy"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "75100008",
+     "display": "Abdominal abscess"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "75878002",
+     "display": "Abdominal aortic aneurysm without rupture"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "75879005",
+     "display": "Abdominal migraine"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "74704000",
+     "display": "Abdominal pain through to back"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "72300008",
+     "display": "Abdominal rigidity"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109551007",
+     "display": "Aberrant insertion of labial frenulum"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109556002",
+     "display": "Aberrant insertion of lingual frenulum"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109750005",
+     "display": "Abfraction"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "103278000",
+     "display": "Abnormal acoustic reflex"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109711006",
+     "display": "Abnormal alveolar housing"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "102971006",
+     "display": "Abnormal auditory evoked potential"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "73426008",
+     "display": "Abnormal bile secretion"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "762656009",
+     "display": "Abnormal blood cell count"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110371003",
+     "display": "Abnormal bone marrow iron"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "102974003",
+     "display": "Abnormal brain stem auditory evoked potential"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "735205007",
+     "display": "Abnormal cardiotochogram tracing"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "102965000",
+     "display": "Abnormal cerebral evoked potential"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "72471000119101",
+     "display": "Abnormal chest sounds"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109562007",
+     "display": "Abnormal chorion"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109439008",
+     "display": "Abnormal crown of tooth"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "763746006",
+     "display": "Abnormal digestive peristalsis"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "102962002",
+     "display": "Abnormal evoked potential"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "102991004",
+     "display": "Abnormal eyes closed straight line walking test"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "72014004",
+     "display": "Abnormal fetal duplication",
+     "inactive": true
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "76310001",
+     "display": "Abnormal first heart sound, S>1<"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110333006",
+     "display": "Abnormal form of root of tooth"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "73241006",
+     "display": "Abnormal haematopoiesis"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "10964611000119109",
+     "display": "Abnormal hair finding"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "103083001",
+     "display": "Abnormal host response"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "73511000119101",
+     "display": "Abnormal iron profile"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109638009",
+     "display": "Abnormal jaw opening"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "103257003",
+     "display": "Abnormal lateral conjugate gaze"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "75183008",
+     "display": "Abnormal liver function"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "103211000",
+     "display": "Abnormal megakaryocyte production"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "103252009",
+     "display": "Abnormal ocular motility"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "73609005",
+     "display": "Abnormal pancreatic secretion"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "73155008",
+     "display": "Abnormal peripheral pulse"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "102882004",
+     "display": "Abnormal placental secretion of chorionic gonadotropin"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "75542001",
+     "display": "Abnormal platelet destruction"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "103610009",
+     "display": "Abnormal presence of endometrial cells in specimen from a menopausal woman"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "72124005",
+     "display": "Abnormal pupillary function"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "69020003",
+     "display": "Abnormal rapid eye movement sleep"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "102800009",
+     "display": "Abnormal renin secretion"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109506007",
+     "display": "Abnormal root proximity between adjacent teeth"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "102946008",
+     "display": "Abnormal sexual behaviour"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "102988004",
+     "display": "Abnormal straight line walking test"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110303004",
+     "display": "Abnormal tooth mobility"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106102002",
+     "display": "Abnormal urinary product"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "102866000",
+     "display": "Abnormal urine"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "103259000",
+     "display": "Abnormal vertical conjugate gaze"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "102968003",
+     "display": "Abnormal visual evoked potential"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "762392002",
+     "display": "Abnormality of nail surface"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "75767000",
+     "display": "Abrasion and/or friction burn of cheek without infection"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "10920005",
+     "display": "Abrasion and/or friction burn of lip with infection"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "72512006",
+     "display": "Abrasion and/or friction burn of nose with infection"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "10995009",
+     "display": "Abrasion and/or friction burn of scapular region with infection"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110152008",
+     "display": "Abrasion of buccal mucosa"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110168002",
+     "display": "Abrasion of chin"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110167007",
+     "display": "Abrasion of circumoral region of face"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110157002",
+     "display": "Abrasion of floor of mouth"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110164000",
+     "display": "Abrasion of forehead"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110159004",
+     "display": "Abrasion of hard palate"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "10900231000119107",
+     "display": "Abrasion of left cornea"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110156006",
+     "display": "Abrasion of mandibular attached gingiva"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110154009",
+     "display": "Abrasion of mandibular vestibule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110155005",
+     "display": "Abrasion of maxillary attached gingiva"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110153003",
+     "display": "Abrasion of maxillary vestibule"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109585008",
+     "display": "Abrasion of neck of tooth"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110162001",
+     "display": "Abrasion of oropharynx"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110165004",
+     "display": "Abrasion of periorbital region of face"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110169005",
+     "display": "Abrasion of preauricular region of face"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105549004",
+     "display": "Abuses volatile solvents",
+     "inactive": true
+    }
+   ]
+  },
+  "https://healthterminologies.gov.au/fhir/ValueSet/adverse-reaction-type-1|1.0.1": {
+   "contains": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "281647001",
+     "display": "Adverse reaction"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "419076005",
+     "display": "Allergic reaction"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "404204005",
+     "display": "Drug interaction with drug"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "95907004",
+     "display": "Drug interaction with food"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "235719002",
+     "display": "Food intolerance"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "12263007",
+     "display": "Hypersensitivity reaction type I"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "90092004",
+     "display": "Hypersensitivity reaction type II"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "83699005",
+     "display": "Hypersensitivity reaction type III"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "28031001",
+     "display": "Hypersensitivity reaction type IV"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "79899007",
+     "display": "Medicine interaction"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "401207004",
+     "display": "Medicine side effects present"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "609406000",
+     "display": "Non-allergic hypersensitivity reaction"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "75478009",
+     "display": "Toxicity"
+    }
+   ]
+  },
+  "https://healthterminologies.gov.au/fhir/ValueSet/adverse-reaction-type-1|1.0.2": {
+   "contains": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "281647001",
+     "display": "Adverse reaction"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "419076005",
+     "display": "Allergic reaction"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "404204005",
+     "display": "Drug interaction with drug"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "95907004",
+     "display": "Drug interaction with food"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "235719002",
+     "display": "Food intolerance"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "12263007",
+     "display": "Hypersensitivity reaction type I"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "90092004",
+     "display": "Hypersensitivity reaction type II"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "83699005",
+     "display": "Hypersensitivity reaction type III"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "28031001",
+     "display": "Hypersensitivity reaction type IV"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "79899007",
+     "display": "Medicine interaction"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "401207004",
+     "display": "Medicine side effects present"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "609406000",
+     "display": "Non-allergic hypersensitivity reaction"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "75478009",
+     "display": "Toxicity"
+    }
+   ]
+  },
+  "https://healthterminologies.gov.au/fhir/ValueSet/australian-dhs-modified-pbs-item-1|1.0.1": {
+   "status": 404,
+   "body": {
+    "resourceType": "OperationOutcome",
+    "issue": [
+     {
+      "severity": "error",
+      "code": "not-found",
+      "details": {
+       "text": "[2dfa08fe-3058-4afd-8749-438fc23c7437]: A usable code system with URL urn:oid:1.2.36.1.2001.1005.22 could not be resolved."
+      },
+      "diagnostics": "[2dfa08fe-3058-4afd-8749-438fc23c7437]: A usable code system with URL urn:oid:1.2.36.1.2001.1005.22 could not be resolved."
+     },
+     {
+      "severity": "information",
+      "code": "informational",
+      "diagnostics": "X-Request-Id: 4346b809-e0c4-42c9-8dd2-9b26d8a62364"
+     }
+    ]
+   }
+  },
+  "https://healthterminologies.gov.au/fhir/ValueSet/australian-dhs-modified-pbs-item-1|1.0.2": {
+   "status": 404,
+   "body": {
+    "resourceType": "OperationOutcome",
+    "issue": [
+     {
+      "severity": "error",
+      "code": "not-found",
+      "details": {
+       "text": "[2dfa08fe-3058-4afd-8749-438fc23c7437]: A usable code system with URL urn:oid:1.2.36.1.2001.1005.22 could not be resolved."
+      },
+      "diagnostics": "[2dfa08fe-3058-4afd-8749-438fc23c7437]: A usable code system with URL urn:oid:1.2.36.1.2001.1005.22 could not be resolved."
+     },
+     {
+      "severity": "information",
+      "code": "informational",
+      "diagnostics": "X-Request-Id: b483d6f9-e723-41ef-afbb-12d8a62f3265"
+     }
+    ]
+   }
+  },
+  "https://healthterminologies.gov.au/fhir/ValueSet/australian-medication-1|1.0.1": {
+   "contains": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101331000168104",
+     "display": "Abacavir/Lamivudine (Mylan)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101381000168103",
+     "display": "Abacavir/Lamivudine (Mylan) tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101391000168100",
+     "display": "Abacavir/Lamivudine (Mylan) tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101401000168103",
+     "display": "Abacavir/Lamivudine (Mylan) tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101411000168100",
+     "display": "Abacavir/Lamivudine (Mylan) tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071031000168103",
+     "display": "Abacavir/Lamivudine 600/300 (GH)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071041000168107",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071051000168109",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071061000168106",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071071000168100",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071000168107",
+     "display": "Abbocillin V"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108974006",
+     "display": "Abciximab"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1045491000168109",
+     "display": "Abiraterone acetate 500 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1045511000168104",
+     "display": "Abiraterone acetate 500 mg tablet, 60"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "101481000036104",
+     "display": "Abisart 150 mg tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104301000036101",
+     "display": "Abisart 150 mg tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104291000036100",
+     "display": "Abisart 150 mg tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "101471000036101",
+     "display": "Abisart 300 mg tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104261000036107",
+     "display": "Abisart 300 mg tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104281000036102",
+     "display": "Abisart 300 mg tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "101491000036102",
+     "display": "Abisart 75 mg tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104271000036104",
+     "display": "Abisart 75 mg tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104321000036106",
+     "display": "Abisart 75 mg tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105151000036103",
+     "display": "Abisart HCT 150/12.5 tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105111000036102",
+     "display": "Abisart HCT 150/12.5 tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105141000036101",
+     "display": "Abisart HCT 300/12.5 tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105101000036104",
+     "display": "Abisart HCT 300/12.5 tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105131000036106",
+     "display": "Abisart HCT 300/25 tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105121000036109",
+     "display": "Abisart HCT 300/25 tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "72905011000036105",
+     "display": "Abraxane"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109077006",
+     "display": "Acarbose"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106561000036102",
+     "display": "Acetylcysteine (Link)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106761000036109",
+     "display": "Acetylcysteine (Link) 600 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108561000036101",
+     "display": "Acetylcysteine (Link) 600 mg tablet, 100"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110461000036101",
+     "display": "Acetylcysteine (Link) 600 mg tablet, 100, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106771000036101",
+     "display": "Acetylcysteine 600 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108571000036109",
+     "display": "Acetylcysteine 600 mg tablet, 100"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1086161000168108",
+     "display": "Aciclovir 5% + hydrocortisone 1% cream"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1086181000168104",
+     "display": "Aciclovir 5% + hydrocortisone 1% cream, 2 g"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "68907011000036107",
+     "display": "Aciclovir Cold Sore (Your Pharmacy) 5% cream, 5 g, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108914001",
+     "display": "Acitretin"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007131000168103",
+     "display": "Act-Hib"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007161000168106",
+     "display": "Act-Hib (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007171000168100",
+     "display": "Act-Hib (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007141000168107",
+     "display": "Act-Hib (Haemophilus influenzae type b conjugate (PRP-T) vaccine) powder for injection, 10 microgram vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007151000168109",
+     "display": "Act-Hib (inert substance) diluent, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053401000168101",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053411000168103",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053371000168104",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053381000168101",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054171000168104",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054181000168101",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054141000168106",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054151000168108",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053311000168107",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053321000168100",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053271000168107",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053281000168105",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053711000168108",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053721000168101",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053671000168109",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053681000168107",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053811000168100",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053821000168107",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053771000168100",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053781000168102",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053491000168107",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053501000168100",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053461000168100",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053471000168106",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035411000168101",
+     "display": "Actonel Combi (1 x Actonel Once-a-Week tablet, 6 x Calcium Carbonate (Sanofi-Aventis) tablets), 7"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035421000168108",
+     "display": "Actonel Combi (1 x Actonel Once-a-Week tablet, 6 x Calcium Carbonate (Sanofi-Aventis) tablets), 7, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035451000168100",
+     "display": "Actonel Combi (12 x Actonel Once-a-Week tablets, 72 x Calcium Carbonate (Sanofi-Aventis) tablets), 84"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035461000168103",
+     "display": "Actonel Combi (12 x Actonel Once-a-Week tablets, 72 x Calcium Carbonate (Sanofi-Aventis) tablets), 84, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035471000168109",
+     "display": "Actonel Combi (16 x Actonel Once-a-Week tablets, 96 x Calcium Carbonate (Sanofi-Aventis) tablets), 112"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035481000168107",
+     "display": "Actonel Combi (16 x Actonel Once-a-Week tablets, 96 x Calcium Carbonate (Sanofi-Aventis) tablets), 112, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035431000168106",
+     "display": "Actonel Combi (2 x Actonel Once-a-Week tablets, 12 x Calcium Carbonate (Sanofi-Aventis) tablets), 14"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035441000168102",
+     "display": "Actonel Combi (2 x Actonel Once-a-Week tablets, 12 x Calcium Carbonate (Sanofi-Aventis) tablets), 14, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "729821000168108",
+     "display": "Adalimumab 40 mg/0.8 mL injection, 2 x 0.8 mL pen devices"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "729851000168100",
+     "display": "Adalimumab 40 mg/0.8 mL injection, 6 x 0.8 mL pen devices"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "729801000168104",
+     "display": "Adalimumab 40 mg/0.8 mL injection, pen device"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108903004",
+     "display": "Adapalene"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7270011000036102",
+     "display": "Adefin XL 30 mg modified release tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7269011000036100",
+     "display": "Adefin XL 60 mg modified release tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108502004",
+     "display": "Adenosine"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "68813011000036105",
+     "display": "Adrenaline (AstraZeneca) 1 in 10 000 (1 mg/10 mL) injection, 10 x 10 mL ampoules"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728601000168106",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728641000168108",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma) 1 in 10 000 (1 mg/10 mL) injection, 10 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728651000168105",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma) 1 in 10 000 (1 mg/10 mL) injection, 10 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728661000168107",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma) 1 in 10 000 (1 mg/10 mL) injection, 10 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "68997011000036109",
+     "display": "Advate (1 x 2000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010591000168108",
+     "display": "Adynovate"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010871000168105",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010881000168108",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010901000168105",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010911000168108",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010951000168109",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010961000168106",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010981000168102",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010991000168104",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010701000168107",
+     "display": "Adynovate (1 x 250 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010711000168105",
+     "display": "Adynovate (1 x 250 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010741000168109",
+     "display": "Adynovate (1 x 250 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010751000168106",
+     "display": "Adynovate (1 x 250 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010791000168101",
+     "display": "Adynovate (1 x 500 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010801000168100",
+     "display": "Adynovate (1 x 500 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010821000168109",
+     "display": "Adynovate (1 x 500 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010831000168107",
+     "display": "Adynovate (1 x 500 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010681000168109",
+     "display": "Adynovate (inert substance) diluent, 2 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010721000168103",
+     "display": "Adynovate (inert substance) diluent, 5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010851000168101",
+     "display": "Adynovate (rurioctocog alfa pegol 1000 units) powder for injection, 1000 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010931000168103",
+     "display": "Adynovate (rurioctocog alfa pegol 2000 units) powder for injection, 2000 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010671000168106",
+     "display": "Adynovate (rurioctocog alfa pegol 250 units) powder for injection, 250 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010771000168102",
+     "display": "Adynovate (rurioctocog alfa pegol 500 units) powder for injection, 500 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1085391000168106",
+     "display": "Aerodiol 150 microgram/actuation nasal spray, 60 actuations, pump pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "691921000168102",
+     "display": "Alen Plus D3 70 mg/140 microgram"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "691931000168104",
+     "display": "Alen Plus D3 70 mg/140 microgram tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "691941000168108",
+     "display": "Alen Plus D3 70 mg/140 microgram tablet, 4"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "691951000168105",
+     "display": "Alen Plus D3 70 mg/140 microgram tablet, 4, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1097031000168102",
+     "display": "Alendronate 70 mg effervescent tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933477721000036102",
+     "display": "Oxycodone (WGR) 5 mg tablet"
+    }
+   ]
+  },
+  "https://healthterminologies.gov.au/fhir/ValueSet/australian-medication-1|1.0.2": {
+   "contains": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101331000168104",
+     "display": "Abacavir/Lamivudine (Mylan)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101381000168103",
+     "display": "Abacavir/Lamivudine (Mylan) tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101391000168100",
+     "display": "Abacavir/Lamivudine (Mylan) tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101401000168103",
+     "display": "Abacavir/Lamivudine (Mylan) tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101411000168100",
+     "display": "Abacavir/Lamivudine (Mylan) tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071031000168103",
+     "display": "Abacavir/Lamivudine 600/300 (GH)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071041000168107",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071051000168109",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071061000168106",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071071000168100",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071000168107",
+     "display": "Abbocillin V"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108974006",
+     "display": "Abciximab"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1045491000168109",
+     "display": "Abiraterone acetate 500 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1045511000168104",
+     "display": "Abiraterone acetate 500 mg tablet, 60"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "101481000036104",
+     "display": "Abisart 150 mg tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104301000036101",
+     "display": "Abisart 150 mg tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104291000036100",
+     "display": "Abisart 150 mg tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "101471000036101",
+     "display": "Abisart 300 mg tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104261000036107",
+     "display": "Abisart 300 mg tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104281000036102",
+     "display": "Abisart 300 mg tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "101491000036102",
+     "display": "Abisart 75 mg tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104271000036104",
+     "display": "Abisart 75 mg tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104321000036106",
+     "display": "Abisart 75 mg tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105151000036103",
+     "display": "Abisart HCT 150/12.5 tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105111000036102",
+     "display": "Abisart HCT 150/12.5 tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105141000036101",
+     "display": "Abisart HCT 300/12.5 tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105101000036104",
+     "display": "Abisart HCT 300/12.5 tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105131000036106",
+     "display": "Abisart HCT 300/25 tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105121000036109",
+     "display": "Abisart HCT 300/25 tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "72905011000036105",
+     "display": "Abraxane"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109077006",
+     "display": "Acarbose"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106561000036102",
+     "display": "Acetylcysteine (Link)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106761000036109",
+     "display": "Acetylcysteine (Link) 600 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108561000036101",
+     "display": "Acetylcysteine (Link) 600 mg tablet, 100"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110461000036101",
+     "display": "Acetylcysteine (Link) 600 mg tablet, 100, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106771000036101",
+     "display": "Acetylcysteine 600 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108571000036109",
+     "display": "Acetylcysteine 600 mg tablet, 100"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1086161000168108",
+     "display": "Aciclovir 5% + hydrocortisone 1% cream"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1086181000168104",
+     "display": "Aciclovir 5% + hydrocortisone 1% cream, 2 g"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "68907011000036107",
+     "display": "Aciclovir Cold Sore (Your Pharmacy) 5% cream, 5 g, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108914001",
+     "display": "Acitretin"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007131000168103",
+     "display": "Act-Hib"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007161000168106",
+     "display": "Act-Hib (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007171000168100",
+     "display": "Act-Hib (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007141000168107",
+     "display": "Act-Hib (Haemophilus influenzae type b conjugate (PRP-T) vaccine) powder for injection, 10 microgram vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007151000168109",
+     "display": "Act-Hib (inert substance) diluent, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053401000168101",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053411000168103",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053371000168104",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053381000168101",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054171000168104",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054181000168101",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054141000168106",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054151000168108",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053311000168107",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053321000168100",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053271000168107",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053281000168105",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053711000168108",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053721000168101",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053671000168109",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053681000168107",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053811000168100",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053821000168107",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053771000168100",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053781000168102",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053491000168107",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053501000168100",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053461000168100",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053471000168106",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035411000168101",
+     "display": "Actonel Combi (1 x Actonel Once-a-Week tablet, 6 x Calcium Carbonate (Sanofi-Aventis) tablets), 7"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035421000168108",
+     "display": "Actonel Combi (1 x Actonel Once-a-Week tablet, 6 x Calcium Carbonate (Sanofi-Aventis) tablets), 7, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035451000168100",
+     "display": "Actonel Combi (12 x Actonel Once-a-Week tablets, 72 x Calcium Carbonate (Sanofi-Aventis) tablets), 84"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035461000168103",
+     "display": "Actonel Combi (12 x Actonel Once-a-Week tablets, 72 x Calcium Carbonate (Sanofi-Aventis) tablets), 84, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035471000168109",
+     "display": "Actonel Combi (16 x Actonel Once-a-Week tablets, 96 x Calcium Carbonate (Sanofi-Aventis) tablets), 112"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035481000168107",
+     "display": "Actonel Combi (16 x Actonel Once-a-Week tablets, 96 x Calcium Carbonate (Sanofi-Aventis) tablets), 112, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035431000168106",
+     "display": "Actonel Combi (2 x Actonel Once-a-Week tablets, 12 x Calcium Carbonate (Sanofi-Aventis) tablets), 14"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035441000168102",
+     "display": "Actonel Combi (2 x Actonel Once-a-Week tablets, 12 x Calcium Carbonate (Sanofi-Aventis) tablets), 14, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "729821000168108",
+     "display": "Adalimumab 40 mg/0.8 mL injection, 2 x 0.8 mL pen devices"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "729851000168100",
+     "display": "Adalimumab 40 mg/0.8 mL injection, 6 x 0.8 mL pen devices"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "729801000168104",
+     "display": "Adalimumab 40 mg/0.8 mL injection, pen device"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108903004",
+     "display": "Adapalene"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7270011000036102",
+     "display": "Adefin XL 30 mg modified release tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "7269011000036100",
+     "display": "Adefin XL 60 mg modified release tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108502004",
+     "display": "Adenosine"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "68813011000036105",
+     "display": "Adrenaline (AstraZeneca) 1 in 10 000 (1 mg/10 mL) injection, 10 x 10 mL ampoules"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728601000168106",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728641000168108",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma) 1 in 10 000 (1 mg/10 mL) injection, 10 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728651000168105",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma) 1 in 10 000 (1 mg/10 mL) injection, 10 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728661000168107",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma) 1 in 10 000 (1 mg/10 mL) injection, 10 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "68997011000036109",
+     "display": "Advate (1 x 2000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010591000168108",
+     "display": "Adynovate"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010871000168105",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010881000168108",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010901000168105",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010911000168108",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010951000168109",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010961000168106",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010981000168102",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010991000168104",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010701000168107",
+     "display": "Adynovate (1 x 250 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010711000168105",
+     "display": "Adynovate (1 x 250 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010741000168109",
+     "display": "Adynovate (1 x 250 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010751000168106",
+     "display": "Adynovate (1 x 250 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010791000168101",
+     "display": "Adynovate (1 x 500 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010801000168100",
+     "display": "Adynovate (1 x 500 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010821000168109",
+     "display": "Adynovate (1 x 500 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010831000168107",
+     "display": "Adynovate (1 x 500 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010681000168109",
+     "display": "Adynovate (inert substance) diluent, 2 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010721000168103",
+     "display": "Adynovate (inert substance) diluent, 5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010851000168101",
+     "display": "Adynovate (rurioctocog alfa pegol 1000 units) powder for injection, 1000 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010931000168103",
+     "display": "Adynovate (rurioctocog alfa pegol 2000 units) powder for injection, 2000 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010671000168106",
+     "display": "Adynovate (rurioctocog alfa pegol 250 units) powder for injection, 250 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010771000168102",
+     "display": "Adynovate (rurioctocog alfa pegol 500 units) powder for injection, 500 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1085391000168106",
+     "display": "Aerodiol 150 microgram/actuation nasal spray, 60 actuations, pump pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "691921000168102",
+     "display": "Alen Plus D3 70 mg/140 microgram"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "691931000168104",
+     "display": "Alen Plus D3 70 mg/140 microgram tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "691941000168108",
+     "display": "Alen Plus D3 70 mg/140 microgram tablet, 4"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "691951000168105",
+     "display": "Alen Plus D3 70 mg/140 microgram tablet, 4, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1097031000168102",
+     "display": "Alendronate 70 mg effervescent tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933477721000036102",
+     "display": "Oxycodone (WGR) 5 mg tablet"
+    }
+   ]
+  }
+ },
+ "valueSetBundle": {
+  "resourceType": "Bundle",
+  "type": "searchset",
+  "total": 6,
+  "entry": [
+   {
+    "resource": {
+     "resourceType": "ValueSet",
+     "url": "https://healthterminologies.gov.au/fhir/ValueSet/adverse-reaction-type-1",
+     "version": "1.0.1",
+     "name": "adverse-reaction-type",
+     "title": "Adverse Reaction Type",
+     "status": "active"
+    }
+   },
+   {
+    "resource": {
+     "resourceType": "ValueSet",
+     "url": "https://healthterminologies.gov.au/fhir/ValueSet/adverse-reaction-type-1",
+     "version": "1.0.2",
+     "name": "AdverseReactionType",
+     "title": "Adverse Reaction Type",
+     "status": "active"
+    }
+   },
+   {
+    "resource": {
+     "resourceType": "ValueSet",
+     "url": "https://healthterminologies.gov.au/fhir/ValueSet/australian-dhs-modified-pbs-item-1",
+     "version": "1.0.1",
+     "name": "australian-department-of-human-services-modified-pharmaceutical-benefits-scheme-schedule-item",
+     "title": "Australian Department of Human Services Modified Pharmaceutical Benefits Scheme Schedule Item",
+     "status": "active"
+    }
+   },
+   {
+    "resource": {
+     "resourceType": "ValueSet",
+     "url": "https://healthterminologies.gov.au/fhir/ValueSet/australian-dhs-modified-pbs-item-1",
+     "version": "1.0.2",
+     "name": "AustralianDepartmentOfHumanServicesModifiedPharmaceuticalBenefitsSchemeScheduleItem",
+     "title": "Australian Department of Human Services Modified Pharmaceutical Benefits Scheme Schedule Item",
+     "status": "active"
+    }
+   },
+   {
+    "resource": {
+     "resourceType": "ValueSet",
+     "url": "https://healthterminologies.gov.au/fhir/ValueSet/australian-medication-1",
+     "version": "1.0.1",
+     "name": "australian-medication",
+     "title": "Australian Medication",
+     "status": "active"
+    }
+   },
+   {
+    "resource": {
+     "resourceType": "ValueSet",
+     "url": "https://healthterminologies.gov.au/fhir/ValueSet/australian-medication-1",
+     "version": "1.0.2",
+     "name": "AustralianMedication",
+     "title": "Australian Medication",
+     "status": "active"
+    }
+   }
+  ]
+ }
+}
