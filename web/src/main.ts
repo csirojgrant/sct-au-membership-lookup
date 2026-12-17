@@ -4,6 +4,7 @@ import { validateSctid } from '../../harvester/src/sctid.ts';
 import { formatDate, formatNumber, loadSets, lookup, type LookupResult } from './data.ts';
 import { toCsv, toJson } from './export.ts';
 import { h, renderShell } from './shell.ts';
+import { attachSuggest } from './suggest.ts';
 import { REPO_URL, shrimpUrl, TOOLS } from './tools.ts';
 
 renderShell(TOOLS[0]!.route);
@@ -133,7 +134,7 @@ let current = 0;
 async function run(raw: string, pushHistory: boolean): Promise<void> {
   const v = validateSctid(raw);
   if (!v.ok) {
-    showError(v.message);
+    showError(v.error === 'not-digits' ? `${v.message} To search by name, type at least 3 letters and pick a concept from the list.` : v.message);
     return;
   }
   clearError();
@@ -180,6 +181,10 @@ function fromUrl(): void {
     resultsEl.replaceChildren();
   }
 }
+attachSuggest(input, (code) => {
+  input.value = code;
+  void run(code, true);
+});
 window.addEventListener('popstate', fromUrl);
 fromUrl();
 void loadSets().catch(() => {}); // warm the cache so the first lookup only waits for one shard

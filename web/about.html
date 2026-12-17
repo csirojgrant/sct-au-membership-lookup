@@ -26,8 +26,13 @@
         release and published as static files. When a new SNOMED CT-AU release appears in the
         <a href="https://www.healthterminologies.gov.au/">National Clinical Terminology Service (NCTS)</a>
         syndication feed, an automated build expands every in-scope set from a public FHIR terminology server that
-        carries NCTS content (<span id="endpoint">see below</span>) and rebuilds this site. Your browser only ever
-        reads those prebuilt files; nothing you enter is sent to a server.
+        carries NCTS content (<span id="endpoint">see below</span>) and rebuilds this site. A lookup reads only
+        those prebuilt files.
+      </p>
+      <p>
+        The one exception is the name search. When you type letters into the lookup box, your browser sends that
+        text to the same terminology server to fetch up to five matching active concepts. Identifiers you type or
+        paste are not sent anywhere.
       </p>
       <ul>
         <li><strong>Reference sets:</strong> every simple-type reference set in the SCT-AU edition, which includes AMT. Inactive members are included.</li>
@@ -47,6 +52,8 @@
         <li>A concept that is in no harvested set is not in the index, so the site cannot tell a valid concept with
           no memberships from an identifier that does not exist. Use the Shrimp link on the result to check.</li>
         <li>The name shown for a concept is the display term the terminology server returned for it.</li>
+        <li>Name suggestions come live from the terminology server, so they can include concepts that are in no
+          harvested set, and they stop working if that server is unavailable. Lookup by identifier is unaffected.</li>
       </ul>
 
       <h2>Sets that could not be expanded</h2>

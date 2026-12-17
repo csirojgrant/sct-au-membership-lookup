@@ -160,9 +160,57 @@ label {
   flex-wrap: wrap;
   gap: 0.5rem;
 }
-input[type='text'] {
+.combo {
+  position: relative;
   flex: 1 1 16rem;
-  max-width: 24rem;
+  max-width: 28rem;
+}
+#suggestions {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 0.25rem);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0.25rem;
+  list-style: none;
+  border: 1px solid var(--muted);
+  border-radius: 0.375rem;
+  background: var(--bg);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.2);
+}
+#suggestions li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 1rem;
+  padding: 0.5rem 0.6rem;
+  border-radius: 0.25rem;
+}
+#suggestions li[role='option'] {
+  cursor: pointer;
+}
+#suggestions li[role='option']:hover,
+#suggestions li[aria-selected='true'] {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+#suggestions li:hover .sctid,
+#suggestions li:hover .tag,
+#suggestions li[aria-selected='true'] .sctid,
+#suggestions li[aria-selected='true'] .tag {
+  color: inherit;
+}
+#suggestions .tag,
+#suggestions .empty {
+  color: var(--muted);
+}
+#suggestions .sctid {
+  font-size: 0.875rem;
+}
+input[type='text'] {
+  width: 100%;
   min-height: 2.75rem;
   padding: 0.5rem 0.75rem;
   border: 2px solid var(--muted);

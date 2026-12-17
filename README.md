@@ -4,7 +4,11 @@ A static GitHub Pages site that answers one question about a SNOMED CT-AU or Aus
 Terminology concept: which reference sets and NCTS ValueSets contain it.
 
 No FHIR terminology operation answers "which sets contain code X", so a GitHub Actions workflow works the
-answer out once per release and publishes it as static JSON. Visitors' browsers read only those files.
+answer out once per release and publishes it as static JSON. A lookup reads only those files.
+
+The lookup box also takes a name. After 3 letters and a 0.5 s pause in typing, the page asks the terminology
+server (the endpoint recorded in `data/meta.json`) for the top 5 matching active concepts; picking one runs
+the lookup. This is the only run-time call to a server, and identifiers are never sent.
 
 ## How it works
 

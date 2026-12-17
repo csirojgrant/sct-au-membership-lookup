@@ -84,3 +84,52 @@ test('S1, S2: the About page and footer show the harvest date, trigger entry and
   await page.goto('./');
   await expect(page.locator('#site-footer')).toContainText('SNOMED CT-AU 30 November 2026');
 });
+
+test('type-ahead: typing a name asks the terminology server once and picking a suggestion runs the lookup', async ({ page }) => {
+  const searches: string[] = [];
+  await page.route('**/ValueSet/$expand**', async (route) => {
+    const url = new URL(route.request().url());
+    searches.push(url.searchParams.get('filter') ?? '');
+    expect(url.searchParams.get('count')).toBe('5');
+    expect(url.searchParams.get('url')).toBe('http://snomed.info/sct/32506021000036107?fhir_vs');
+    await route.fulfill({
+      contentType: 'application/fhir+json',
+      body: JSON.stringify({
+        resourceType: 'ValueSet',
+        expansion: {
+          contains: [
+            { system: 'http://snomed.info/sct', code: '21821011000036104', display: 'Oxycodone', designation: [{ use: { code: '900000000000003001' }, value: 'Oxycodone (medicinal product)' }] },
+            { system: 'http://snomed.info/sct', code: OXYCODONE, display: 'Oxycodone (WGR) 5 mg tablet', designation: [{ use: { code: '900000000000003001' }, value: 'Oxycodone (WGR) 5 mg tablet (trade product unit of use)' }] },
+          ],
+        },
+      }),
+    });
+  });
+  await page.goto('./');
+  const input = page.getByRole('combobox', { name: 'Concept identifier (SCTID) or name' });
+  await input.pressSequentially('oxycod', { delay: 30 });
+  const options = page.getByRole('listbox', { name: 'Matching concepts' }).getByRole('option');
+  await expect(options).toHaveCount(2);
+  await expect(options.nth(1)).toContainText('Oxycodone (WGR) 5 mg tablet (trade product unit of use)');
+  expect(searches).toEqual(['oxycod']); // debounced: one request, not one per keystroke
+
+  await input.press('ArrowDown');
+  await input.press('ArrowDown');
+  await expect(input).toHaveAttribute('aria-activedescendant', 'suggestion-1');
+  await input.press('Enter');
+  await expect(input).toHaveValue(OXYCODONE);
+  await expect(page.locator('#concept-pt')).toHaveText('Oxycodone (WGR) 5 mg tablet');
+  await expect(page.getByRole('listbox', { name: 'Matching concepts' })).toBeHidden();
+});
+
+test('type-ahead: an identifier being typed is not sent to the terminology server', async ({ page }) => {
+  let searches = 0;
+  await page.route('**/ValueSet/$expand**', (route) => {
+    searches++;
+    return route.abort();
+  });
+  await page.goto('./');
+  await page.getByRole('combobox').pressSequentially('93347772', { delay: 20 });
+  await page.waitForTimeout(800);
+  expect(searches).toBe(0);
+});

@@ -13,17 +13,23 @@
     <main id="main">
       <h1>Concept membership lookup</h1>
       <p class="lede">
-        Enter a SNOMED CT-AU or AMT concept identifier to see every reference set and NCTS ValueSet that contains it.
+        Enter a SNOMED CT-AU or AMT concept identifier, or start typing its name, to see every reference set and
+        NCTS ValueSet that contains it.
       </p>
 
       <form id="lookup-form" novalidate>
-        <label for="code">Concept identifier (SCTID)</label>
+        <label for="code">Concept identifier (SCTID) or name</label>
         <div class="field-row">
-          <input id="code" name="code" type="text" inputmode="numeric" autocomplete="off" spellcheck="false"
-                 maxlength="40" aria-describedby="code-hint code-error" />
+          <div class="combo">
+            <input id="code" name="code" type="text" autocomplete="off" spellcheck="false"
+                   maxlength="100" aria-describedby="code-hint code-error" />
+          </div>
           <button type="submit">Look up</button>
         </div>
-        <p id="code-hint" class="hint">Digits only, for example 933477721000036102.</p>
+        <p id="code-hint" class="hint">
+          Enter an SCTID such as 933477721000036102, or type at least 3 letters of a name, such as aspirin, and pick
+          a concept from the list.
+        </p>
         <p id="code-error" class="error" role="alert"></p>
       </form>
 
