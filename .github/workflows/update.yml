@@ -60,7 +60,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     env:
       ENTRY_ID: ${{ needs.poll.outputs.entry_id }}
       ENTRY_TITLE: ${{ needs.poll.outputs.entry_title }}
@@ -96,6 +96,16 @@ jobs:
           path: web/dist
       - name: Deploy to GitHub Pages
         id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # The deploy can run before GitHub lists the artifact that was just uploaded. One retry after a
+      # pause avoids repeating the whole harvest for that. If the retry fails, the job fails.
+      - name: Wait before retrying the deploy
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy to GitHub Pages (retry)
+        id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
 
       - name: Commit the marker
