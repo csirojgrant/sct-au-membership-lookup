@@ -1997,14 +1997,14 @@
       "severity": "error",
       "code": "not-found",
       "details": {
-       "text": "[2dfa08fe-3058-4afd-8749-438fc23c7437]: A usable code system with URL urn:oid:1.2.36.1.2001.1005.22 could not be resolved."
+       "text": "[7e9b3920-54e9-46ba-bc53-afd9aef3b7cc]: A usable code system with URL urn:oid:1.2.36.1.2001.1005.22 could not be resolved."
       },
-      "diagnostics": "[2dfa08fe-3058-4afd-8749-438fc23c7437]: A usable code system with URL urn:oid:1.2.36.1.2001.1005.22 could not be resolved."
+      "diagnostics": "[7e9b3920-54e9-46ba-bc53-afd9aef3b7cc]: A usable code system with URL urn:oid:1.2.36.1.2001.1005.22 could not be resolved."
      },
      {
       "severity": "information",
       "code": "informational",
-      "diagnostics": "X-Request-Id: 4346b809-e0c4-42c9-8dd2-9b26d8a62364"
+      "diagnostics": "X-Request-Id: 27e3735f-92f5-4eb1-b2ee-827fe30d427b"
      }
     ]
    }
@@ -2018,14 +2018,14 @@
       "severity": "error",
       "code": "not-found",
       "details": {
-       "text": "[2dfa08fe-3058-4afd-8749-438fc23c7437]: A usable code system with URL urn:oid:1.2.36.1.2001.1005.22 could not be resolved."
+       "text": "[7e9b3920-54e9-46ba-bc53-afd9aef3b7cc]: A usable code system with URL urn:oid:1.2.36.1.2001.1005.22 could not be resolved."
       },
-      "diagnostics": "[2dfa08fe-3058-4afd-8749-438fc23c7437]: A usable code system with URL urn:oid:1.2.36.1.2001.1005.22 could not be resolved."
+      "diagnostics": "[7e9b3920-54e9-46ba-bc53-afd9aef3b7cc]: A usable code system with URL urn:oid:1.2.36.1.2001.1005.22 could not be resolved."
      },
      {
       "severity": "information",
       "code": "informational",
-      "diagnostics": "X-Request-Id: b483d6f9-e723-41ef-afbb-12d8a62f3265"
+      "diagnostics": "X-Request-Id: ee726acc-2f3e-4c17-b3da-b884615e414b"
      }
     ]
    }
@@ -3247,12 +3247,2490 @@
      "display": "Oxycodone (WGR) 5 mg tablet"
     }
    ]
+  },
+  "https://healthterminologies.gov.au/fhir/ValueSet/australian-vaccine-1|1.0.1": {
+   "contains": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101331000168104",
+     "display": "Abacavir/Lamivudine (Mylan)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101381000168103",
+     "display": "Abacavir/Lamivudine (Mylan) tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101391000168100",
+     "display": "Abacavir/Lamivudine (Mylan) tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101401000168103",
+     "display": "Abacavir/Lamivudine (Mylan) tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101411000168100",
+     "display": "Abacavir/Lamivudine (Mylan) tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071031000168103",
+     "display": "Abacavir/Lamivudine 600/300 (GH)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071041000168107",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071051000168109",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071061000168106",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071071000168100",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071000168107",
+     "display": "Abbocillin V"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108974006",
+     "display": "Abciximab"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1045491000168109",
+     "display": "Abiraterone acetate 500 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1045511000168104",
+     "display": "Abiraterone acetate 500 mg tablet, 60"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "101481000036104",
+     "display": "Abisart 150 mg tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104301000036101",
+     "display": "Abisart 150 mg tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104291000036100",
+     "display": "Abisart 150 mg tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "101471000036101",
+     "display": "Abisart 300 mg tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104261000036107",
+     "display": "Abisart 300 mg tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104281000036102",
+     "display": "Abisart 300 mg tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "101491000036102",
+     "display": "Abisart 75 mg tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104271000036104",
+     "display": "Abisart 75 mg tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104321000036106",
+     "display": "Abisart 75 mg tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105151000036103",
+     "display": "Abisart HCT 150/12.5 tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105111000036102",
+     "display": "Abisart HCT 150/12.5 tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105141000036101",
+     "display": "Abisart HCT 300/12.5 tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105101000036104",
+     "display": "Abisart HCT 300/12.5 tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105131000036106",
+     "display": "Abisart HCT 300/25 tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105121000036109",
+     "display": "Abisart HCT 300/25 tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "72905011000036105",
+     "display": "Abraxane"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ABRSV",
+     "display": "ABRYSVO"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ACAM",
+     "display": "ACAM2000"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109077006",
+     "display": "Acarbose"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106561000036102",
+     "display": "Acetylcysteine (Link)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106761000036109",
+     "display": "Acetylcysteine (Link) 600 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108561000036101",
+     "display": "Acetylcysteine (Link) 600 mg tablet, 100"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110461000036101",
+     "display": "Acetylcysteine (Link) 600 mg tablet, 100, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106771000036101",
+     "display": "Acetylcysteine 600 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108571000036109",
+     "display": "Acetylcysteine 600 mg tablet, 100"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1086161000168108",
+     "display": "Aciclovir 5% + hydrocortisone 1% cream"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1086181000168104",
+     "display": "Aciclovir 5% + hydrocortisone 1% cream, 2 g"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "68907011000036107",
+     "display": "Aciclovir Cold Sore (Your Pharmacy) 5% cream, 5 g, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108914001",
+     "display": "Acitretin"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007131000168103",
+     "display": "Act-Hib"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007161000168106",
+     "display": "Act-Hib (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007171000168100",
+     "display": "Act-Hib (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007141000168107",
+     "display": "Act-Hib (Haemophilus influenzae type b conjugate (PRP-T) vaccine) powder for injection, 10 microgram vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007151000168109",
+     "display": "Act-Hib (inert substance) diluent, 0.5 mL syringe"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "PRPT",
+     "display": "ActHIB"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053401000168101",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053411000168103",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053371000168104",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053381000168101",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054171000168104",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054181000168101",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054141000168106",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054151000168108",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053311000168107",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053321000168100",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053271000168107",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053281000168105",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053711000168108",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053721000168101",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053671000168109",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053681000168107",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053811000168100",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053821000168107",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053771000168100",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053781000168102",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053491000168107",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053501000168100",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053461000168100",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053471000168106",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035411000168101",
+     "display": "Actonel Combi (1 x Actonel Once-a-Week tablet, 6 x Calcium Carbonate (Sanofi-Aventis) tablets), 7"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035421000168108",
+     "display": "Actonel Combi (1 x Actonel Once-a-Week tablet, 6 x Calcium Carbonate (Sanofi-Aventis) tablets), 7, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035451000168100",
+     "display": "Actonel Combi (12 x Actonel Once-a-Week tablets, 72 x Calcium Carbonate (Sanofi-Aventis) tablets), 84"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035461000168103",
+     "display": "Actonel Combi (12 x Actonel Once-a-Week tablets, 72 x Calcium Carbonate (Sanofi-Aventis) tablets), 84, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035471000168109",
+     "display": "Actonel Combi (16 x Actonel Once-a-Week tablets, 96 x Calcium Carbonate (Sanofi-Aventis) tablets), 112"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035481000168107",
+     "display": "Actonel Combi (16 x Actonel Once-a-Week tablets, 96 x Calcium Carbonate (Sanofi-Aventis) tablets), 112, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035431000168106",
+     "display": "Actonel Combi (2 x Actonel Once-a-Week tablets, 12 x Calcium Carbonate (Sanofi-Aventis) tablets), 14"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035441000168102",
+     "display": "Actonel Combi (2 x Actonel Once-a-Week tablets, 12 x Calcium Carbonate (Sanofi-Aventis) tablets), 14, blister pack"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ADCL",
+     "display": "Adacel"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ADPO",
+     "display": "Adacel Polio"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "729821000168108",
+     "display": "Adalimumab 40 mg/0.8 mL injection, 2 x 0.8 mL pen devices"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "729851000168100",
+     "display": "Adalimumab 40 mg/0.8 mL injection, 6 x 0.8 mL pen devices"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "729801000168104",
+     "display": "Adalimumab 40 mg/0.8 mL injection, pen device"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108903004",
+     "display": "Adapalene"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108502004",
+     "display": "Adenosine"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "68813011000036105",
+     "display": "Adrenaline (AstraZeneca) 1 in 10 000 (1 mg/10 mL) injection, 10 x 10 mL ampoules"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728601000168106",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728641000168108",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma) 1 in 10 000 (1 mg/10 mL) injection, 10 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728651000168105",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma) 1 in 10 000 (1 mg/10 mL) injection, 10 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728661000168107",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma) 1 in 10 000 (1 mg/10 mL) injection, 10 mL syringe"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ADT",
+     "display": "ADT Booster"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "68997011000036109",
+     "display": "Advate (1 x 2000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010591000168108",
+     "display": "Adynovate"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010871000168105",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010881000168108",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010901000168105",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010911000168108",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010951000168109",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010961000168106",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010981000168102",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010991000168104",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010701000168107",
+     "display": "Adynovate (1 x 250 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010711000168105",
+     "display": "Adynovate (1 x 250 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010741000168109",
+     "display": "Adynovate (1 x 250 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010751000168106",
+     "display": "Adynovate (1 x 250 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010791000168101",
+     "display": "Adynovate (1 x 500 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010801000168100",
+     "display": "Adynovate (1 x 500 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010821000168109",
+     "display": "Adynovate (1 x 500 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010831000168107",
+     "display": "Adynovate (1 x 500 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010681000168109",
+     "display": "Adynovate (inert substance) diluent, 2 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010721000168103",
+     "display": "Adynovate (inert substance) diluent, 5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010851000168101",
+     "display": "Adynovate (rurioctocog alfa pegol 1000 units) powder for injection, 1000 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010931000168103",
+     "display": "Adynovate (rurioctocog alfa pegol 2000 units) powder for injection, 2000 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010671000168106",
+     "display": "Adynovate (rurioctocog alfa pegol 250 units) powder for injection, 250 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010771000168102",
+     "display": "Adynovate (rurioctocog alfa pegol 500 units) powder for injection, 500 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1085391000168106",
+     "display": "Aerodiol 150 microgram/actuation nasal spray, 60 actuations, pump pack"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "AFLR",
+     "display": "Afluria Quad"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933477721000036102",
+     "display": "Oxycodone (WGR) 5 mg tablet"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "AFLQUA",
+     "display": "Afluria Quad (NIP)",
+     "inactive": true
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "QUADAF",
+     "display": "Afluria Quad (Non-NIP)",
+     "inactive": true
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "AGRPAL",
+     "display": "Agrippal",
+     "inactive": true
+    }
+   ]
+  },
+  "https://healthterminologies.gov.au/fhir/ValueSet/australian-vaccine-1|1.0.2": {
+   "contains": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101331000168104",
+     "display": "Abacavir/Lamivudine (Mylan)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101381000168103",
+     "display": "Abacavir/Lamivudine (Mylan) tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101391000168100",
+     "display": "Abacavir/Lamivudine (Mylan) tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101401000168103",
+     "display": "Abacavir/Lamivudine (Mylan) tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1101411000168100",
+     "display": "Abacavir/Lamivudine (Mylan) tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071031000168103",
+     "display": "Abacavir/Lamivudine 600/300 (GH)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071041000168107",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071051000168109",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071061000168106",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071071000168100",
+     "display": "Abacavir/Lamivudine 600/300 (GH) tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1071000168107",
+     "display": "Abbocillin V"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108974006",
+     "display": "Abciximab"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1045491000168109",
+     "display": "Abiraterone acetate 500 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1045511000168104",
+     "display": "Abiraterone acetate 500 mg tablet, 60"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "101481000036104",
+     "display": "Abisart 150 mg tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104301000036101",
+     "display": "Abisart 150 mg tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104291000036100",
+     "display": "Abisart 150 mg tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "101471000036101",
+     "display": "Abisart 300 mg tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104261000036107",
+     "display": "Abisart 300 mg tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104281000036102",
+     "display": "Abisart 300 mg tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "101491000036102",
+     "display": "Abisart 75 mg tablet, 30"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104271000036104",
+     "display": "Abisart 75 mg tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "104321000036106",
+     "display": "Abisart 75 mg tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105151000036103",
+     "display": "Abisart HCT 150/12.5 tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105111000036102",
+     "display": "Abisart HCT 150/12.5 tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105141000036101",
+     "display": "Abisart HCT 300/12.5 tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105101000036104",
+     "display": "Abisart HCT 300/12.5 tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105131000036106",
+     "display": "Abisart HCT 300/25 tablet, 30, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "105121000036109",
+     "display": "Abisart HCT 300/25 tablet, 30, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "72905011000036105",
+     "display": "Abraxane"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ABRSV",
+     "display": "ABRYSVO"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ACAM",
+     "display": "ACAM2000"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "109077006",
+     "display": "Acarbose"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106561000036102",
+     "display": "Acetylcysteine (Link)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106761000036109",
+     "display": "Acetylcysteine (Link) 600 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108561000036101",
+     "display": "Acetylcysteine (Link) 600 mg tablet, 100"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "110461000036101",
+     "display": "Acetylcysteine (Link) 600 mg tablet, 100, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "106771000036101",
+     "display": "Acetylcysteine 600 mg tablet"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108571000036109",
+     "display": "Acetylcysteine 600 mg tablet, 100"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1086161000168108",
+     "display": "Aciclovir 5% + hydrocortisone 1% cream"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1086181000168104",
+     "display": "Aciclovir 5% + hydrocortisone 1% cream, 2 g"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "68907011000036107",
+     "display": "Aciclovir Cold Sore (Your Pharmacy) 5% cream, 5 g, bottle"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108914001",
+     "display": "Acitretin"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007131000168103",
+     "display": "Act-Hib"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007161000168106",
+     "display": "Act-Hib (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007171000168100",
+     "display": "Act-Hib (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007141000168107",
+     "display": "Act-Hib (Haemophilus influenzae type b conjugate (PRP-T) vaccine) powder for injection, 10 microgram vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007151000168109",
+     "display": "Act-Hib (inert substance) diluent, 0.5 mL syringe"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "PRPT",
+     "display": "ActHIB"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053401000168101",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053411000168103",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053371000168104",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053381000168101",
+     "display": "Actiq with Integral Applicator 1200 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054171000168104",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054181000168101",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054141000168106",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1054151000168108",
+     "display": "Actiq with Integral Applicator 1600 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053311000168107",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053321000168100",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053271000168107",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053281000168105",
+     "display": "Actiq with Integral Applicator 200 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053711000168108",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053721000168101",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053671000168109",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053681000168107",
+     "display": "Actiq with Integral Applicator 400 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053811000168100",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053821000168107",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053771000168100",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053781000168102",
+     "display": "Actiq with Integral Applicator 600 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053491000168107",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 15"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053501000168100",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 15, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053461000168100",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 6"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1053471000168106",
+     "display": "Actiq with Integral Applicator 800 microgram lozenge, 6, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035411000168101",
+     "display": "Actonel Combi (1 x Actonel Once-a-Week tablet, 6 x Calcium Carbonate (Sanofi-Aventis) tablets), 7"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035421000168108",
+     "display": "Actonel Combi (1 x Actonel Once-a-Week tablet, 6 x Calcium Carbonate (Sanofi-Aventis) tablets), 7, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035451000168100",
+     "display": "Actonel Combi (12 x Actonel Once-a-Week tablets, 72 x Calcium Carbonate (Sanofi-Aventis) tablets), 84"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035461000168103",
+     "display": "Actonel Combi (12 x Actonel Once-a-Week tablets, 72 x Calcium Carbonate (Sanofi-Aventis) tablets), 84, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035471000168109",
+     "display": "Actonel Combi (16 x Actonel Once-a-Week tablets, 96 x Calcium Carbonate (Sanofi-Aventis) tablets), 112"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035481000168107",
+     "display": "Actonel Combi (16 x Actonel Once-a-Week tablets, 96 x Calcium Carbonate (Sanofi-Aventis) tablets), 112, blister pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035431000168106",
+     "display": "Actonel Combi (2 x Actonel Once-a-Week tablets, 12 x Calcium Carbonate (Sanofi-Aventis) tablets), 14"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1035441000168102",
+     "display": "Actonel Combi (2 x Actonel Once-a-Week tablets, 12 x Calcium Carbonate (Sanofi-Aventis) tablets), 14, blister pack"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ADCL",
+     "display": "Adacel"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ADPO",
+     "display": "Adacel Polio"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "729821000168108",
+     "display": "Adalimumab 40 mg/0.8 mL injection, 2 x 0.8 mL pen devices"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "729851000168100",
+     "display": "Adalimumab 40 mg/0.8 mL injection, 6 x 0.8 mL pen devices"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "729801000168104",
+     "display": "Adalimumab 40 mg/0.8 mL injection, pen device"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108903004",
+     "display": "Adapalene"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "108502004",
+     "display": "Adenosine"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "68813011000036105",
+     "display": "Adrenaline (AstraZeneca) 1 in 10 000 (1 mg/10 mL) injection, 10 x 10 mL ampoules"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728601000168106",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma)"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728641000168108",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma) 1 in 10 000 (1 mg/10 mL) injection, 10 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728651000168105",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma) 1 in 10 000 (1 mg/10 mL) injection, 10 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "728661000168107",
+     "display": "Adrenaline Min-I-Jet (UCB Pharma) 1 in 10 000 (1 mg/10 mL) injection, 10 mL syringe"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ADT",
+     "display": "ADT Booster"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "68997011000036109",
+     "display": "Advate (1 x 2000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010591000168108",
+     "display": "Adynovate"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010871000168105",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010881000168108",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010901000168105",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010911000168108",
+     "display": "Adynovate (1 x 1000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010951000168109",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010961000168106",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010981000168102",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010991000168104",
+     "display": "Adynovate (1 x 2000 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010701000168107",
+     "display": "Adynovate (1 x 250 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010711000168105",
+     "display": "Adynovate (1 x 250 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010741000168109",
+     "display": "Adynovate (1 x 250 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010751000168106",
+     "display": "Adynovate (1 x 250 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010791000168101",
+     "display": "Adynovate (1 x 500 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010801000168100",
+     "display": "Adynovate (1 x 500 units vial, 1 x 2 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010821000168109",
+     "display": "Adynovate (1 x 500 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010831000168107",
+     "display": "Adynovate (1 x 500 units vial, 1 x 5 mL inert diluent vial), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010681000168109",
+     "display": "Adynovate (inert substance) diluent, 2 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010721000168103",
+     "display": "Adynovate (inert substance) diluent, 5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010851000168101",
+     "display": "Adynovate (rurioctocog alfa pegol 1000 units) powder for injection, 1000 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010931000168103",
+     "display": "Adynovate (rurioctocog alfa pegol 2000 units) powder for injection, 2000 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010671000168106",
+     "display": "Adynovate (rurioctocog alfa pegol 250 units) powder for injection, 250 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1010771000168102",
+     "display": "Adynovate (rurioctocog alfa pegol 500 units) powder for injection, 500 units vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1085391000168106",
+     "display": "Aerodiol 150 microgram/actuation nasal spray, 60 actuations, pump pack"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "AFLR",
+     "display": "Afluria Quad"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933477721000036102",
+     "display": "Oxycodone (WGR) 5 mg tablet"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "AFLQUA",
+     "display": "Afluria Quad (NIP)",
+     "inactive": true
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "QUADAF",
+     "display": "Afluria Quad (Non-NIP)",
+     "inactive": true
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "AGRPAL",
+     "display": "Agrippal",
+     "inactive": true
+    }
+   ]
+  },
+  "https://healthterminologies.gov.au/fhir/ValueSet/australian-vaccine-2|2.0.0": {
+   "contains": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933463991000036104",
+     "display": "A/Croatia/10136RV/2023 (H3N2)-like virus 60 microgram/0.7 mL + A/Victoria/4897/2022 (H1N1)pdm09-like virus 60 microgram/0.7 mL + B/Austria/1359417/2021-like virus 60 microgram/0.7 mL + B/Phuket/3073/2013-like virus 60 microgram/0.7 mL injection, 10 x 0.7 mL syringes"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ABRSV",
+     "display": "ABRYSVO"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788081000168104",
+     "display": "Abrysvo"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788141000168108",
+     "display": "Abrysvo (1 x 120 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788151000168105",
+     "display": "Abrysvo (1 x 120 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788201000168102",
+     "display": "Abrysvo (10 x 120 microgram vaccine vials, 10 x 0.5 mL inert diluent syringes), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788211000168104",
+     "display": "Abrysvo (10 x 120 microgram vaccine vials, 10 x 0.5 mL inert diluent syringes), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788171000168101",
+     "display": "Abrysvo (5 x 120 microgram vaccine vials, 5 x 0.5 mL inert diluent syringes), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788181000168103",
+     "display": "Abrysvo (5 x 120 microgram vaccine vials, 5 x 0.5 mL inert diluent syringes), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788111000168109",
+     "display": "Abrysvo (RSV (respiratory syncytial virus) bivalent vaccine) powder for injection, 120 microgram vial"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ACAM",
+     "display": "ACAM2000"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "922958011000036100",
+     "display": "Acam2000"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "821321000168103",
+     "display": "Acam2000 (50 x vaccine vials, 50 x 0.6 mL inert diluent vials), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "821331000168100",
+     "display": "Acam2000 (50 x vaccine vials, 50 x 0.6 mL inert diluent vials), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "821301000168107",
+     "display": "Acam2000 (smallpox live vaccine) powder for injection, vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007131000168103",
+     "display": "Act-Hib"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007161000168106",
+     "display": "Act-Hib (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007171000168100",
+     "display": "Act-Hib (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007141000168107",
+     "display": "Act-Hib (Haemophilus influenzae type b conjugate (PRP-T) vaccine) powder for injection, 10 microgram vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1480511000168105",
+     "display": "Act-Hib Needle Free (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1480521000168103",
+     "display": "Act-Hib Needle Free (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1530741000168103",
+     "display": "Act-Hib Needle Free (10 x 10 microgram vaccine vials, 10 x 0.5 mL inert diluent syringes), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1530751000168101",
+     "display": "Act-Hib Needle Free (10 x 10 microgram vaccine vials, 10 x 0.5 mL inert diluent syringes), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1480491000168100",
+     "display": "Act-Hib Needle Free (Haemophilus influenzae type b conjugate (PRP-T) vaccine) powder for injection, 10 microgram vial"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "PRPT",
+     "display": "ActHIB"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ADCL",
+     "display": "Adacel"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "73714011000036109",
+     "display": "Adacel"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789181000168106",
+     "display": "Adacel injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789201000168107",
+     "display": "Adacel injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789211000168105",
+     "display": "Adacel injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789231000168100",
+     "display": "Adacel injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789251000168106",
+     "display": "Adacel injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789261000168108",
+     "display": "Adacel injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789281000168104",
+     "display": "Adacel injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789291000168101",
+     "display": "Adacel injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789311000168102",
+     "display": "Adacel injection, 5 x 0.5 mL vials"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789321000168109",
+     "display": "Adacel injection, 5 x 0.5 mL vials"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ADPO",
+     "display": "Adacel Polio"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "73693011000036101",
+     "display": "Adacel Polio"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789421000168104",
+     "display": "Adacel Polio injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789441000168105",
+     "display": "Adacel Polio injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789451000168107",
+     "display": "Adacel Polio injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789501000168109",
+     "display": "Adacel Polio injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789521000168100",
+     "display": "Adacel Polio injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789531000168102",
+     "display": "Adacel Polio injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789471000168103",
+     "display": "Adacel Polio injection, 5 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789481000168100",
+     "display": "Adacel Polio injection, 5 x 0.5 mL syringes"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ADT",
+     "display": "ADT Booster"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "12781000168102",
+     "display": "ADT Booster"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790291000168109",
+     "display": "ADT Booster injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790311000168108",
+     "display": "ADT Booster injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790321000168101",
+     "display": "ADT Booster injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790341000168107",
+     "display": "ADT Booster injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790361000168106",
+     "display": "ADT Booster injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790371000168100",
+     "display": "ADT Booster injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790401000168102",
+     "display": "ADT Booster injection, 5 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790411000168104",
+     "display": "ADT Booster injection, 5 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790431000168109",
+     "display": "ADT Booster injection, 5 x 0.5 mL vials"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790441000168100",
+     "display": "ADT Booster injection, 5 x 0.5 mL vials"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "21291000168107",
+     "display": "ADT Vaccine"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790451000168103",
+     "display": "ADT Vaccine injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790461000168101",
+     "display": "ADT Vaccine injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790471000168107",
+     "display": "ADT Vaccine injection, 0.5 mL syringe"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "AFLR",
+     "display": "Afluria Quad"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "AFLQUA",
+     "display": "Afluria Quad (NIP)",
+     "inactive": true
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "QUADAF",
+     "display": "Afluria Quad (Non-NIP)",
+     "inactive": true
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "899801000168108",
+     "display": "Afluria Quad 2017"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "899811000168106",
+     "display": "Afluria Quad 2017 injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "899831000168101",
+     "display": "Afluria Quad 2017 injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "899841000168105",
+     "display": "Afluria Quad 2017 injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "899851000168107",
+     "display": "Afluria Quad 2017 injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "899861000168109",
+     "display": "Afluria Quad 2017 injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121841000168107",
+     "display": "Afluria Quad 2018"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121891000168104",
+     "display": "Afluria Quad 2018 injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121911000168102",
+     "display": "Afluria Quad 2018 injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121921000168109",
+     "display": "Afluria Quad 2018 injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121941000168103",
+     "display": "Afluria Quad 2018 injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121951000168101",
+     "display": "Afluria Quad 2018 injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121961000168104",
+     "display": "Afluria Quad 2018 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121971000168105",
+     "display": "Afluria Quad 2018 Needle Free injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121981000168108",
+     "display": "Afluria Quad 2018 Needle Free injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121991000168106",
+     "display": "Afluria Quad 2018 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1122001000168108",
+     "display": "Afluria Quad 2018 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294001000168105",
+     "display": "Afluria Quad 2019"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294731000168101",
+     "display": "Afluria Quad 2019 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294741000168105",
+     "display": "Afluria Quad 2019 Needle Free injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294751000168107",
+     "display": "Afluria Quad 2019 Needle Free injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294771000168103",
+     "display": "Afluria Quad 2019 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294781000168100",
+     "display": "Afluria Quad 2019 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294151000168108",
+     "display": "Afluria Quad 2019 with Needle injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294171000168104",
+     "display": "Afluria Quad 2019 with Needle injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294181000168101",
+     "display": "Afluria Quad 2019 with Needle injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294201000168100",
+     "display": "Afluria Quad 2019 with Needle injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294211000168102",
+     "display": "Afluria Quad 2019 with Needle injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453681000168104",
+     "display": "Afluria Quad 2020"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453741000168104",
+     "display": "Afluria Quad 2020 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453751000168102",
+     "display": "Afluria Quad 2020 Needle Free injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453761000168100",
+     "display": "Afluria Quad 2020 Needle Free injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453771000168106",
+     "display": "Afluria Quad 2020 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453781000168109",
+     "display": "Afluria Quad 2020 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453691000168101",
+     "display": "Afluria Quad 2020 with Needle injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453701000168101",
+     "display": "Afluria Quad 2020 with Needle injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453711000168103",
+     "display": "Afluria Quad 2020 with Needle injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453721000168105",
+     "display": "Afluria Quad 2020 with Needle injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453731000168108",
+     "display": "Afluria Quad 2020 with Needle injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532031000168109",
+     "display": "Afluria Quad 2021"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532361000168104",
+     "display": "Afluria Quad 2021 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532371000168105",
+     "display": "Afluria Quad 2021 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532381000168108",
+     "display": "Afluria Quad 2021 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532391000168106",
+     "display": "Afluria Quad 2021 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532401000168108",
+     "display": "Afluria Quad 2021 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532681000168102",
+     "display": "Afluria Quad 2021 with Attached Needle injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532691000168104",
+     "display": "Afluria Quad 2021 with Attached Needle injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532701000168104",
+     "display": "Afluria Quad 2021 with Attached Needle injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532711000168101",
+     "display": "Afluria Quad 2021 with Attached Needle injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532721000168108",
+     "display": "Afluria Quad 2021 with Attached Needle injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1605341000168105",
+     "display": "Afluria Quad 2022"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1605361000168109",
+     "display": "Afluria Quad 2022 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1605371000168103",
+     "display": "Afluria Quad 2022 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1605381000168100",
+     "display": "Afluria Quad 2022 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "AGRPAL",
+     "display": "Agrippal",
+     "inactive": true
+    }
+   ]
+  },
+  "https://healthterminologies.gov.au/fhir/ValueSet/australian-vaccine-2|2.0.1": {
+   "contains": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "933463991000036104",
+     "display": "A/Croatia/10136RV/2023 (H3N2)-like virus 60 microgram/0.7 mL + A/Victoria/4897/2022 (H1N1)pdm09-like virus 60 microgram/0.7 mL + B/Austria/1359417/2021-like virus 60 microgram/0.7 mL + B/Phuket/3073/2013-like virus 60 microgram/0.7 mL injection, 10 x 0.7 mL syringes"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ABRSV",
+     "display": "ABRYSVO"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788081000168104",
+     "display": "Abrysvo"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788141000168108",
+     "display": "Abrysvo (1 x 120 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788151000168105",
+     "display": "Abrysvo (1 x 120 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788201000168102",
+     "display": "Abrysvo (10 x 120 microgram vaccine vials, 10 x 0.5 mL inert diluent syringes), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788211000168104",
+     "display": "Abrysvo (10 x 120 microgram vaccine vials, 10 x 0.5 mL inert diluent syringes), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788171000168101",
+     "display": "Abrysvo (5 x 120 microgram vaccine vials, 5 x 0.5 mL inert diluent syringes), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788181000168103",
+     "display": "Abrysvo (5 x 120 microgram vaccine vials, 5 x 0.5 mL inert diluent syringes), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1788111000168109",
+     "display": "Abrysvo (RSV (respiratory syncytial virus) bivalent vaccine) powder for injection, 120 microgram vial"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ACAM",
+     "display": "ACAM2000"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "922958011000036100",
+     "display": "Acam2000"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "821321000168103",
+     "display": "Acam2000 (50 x vaccine vials, 50 x 0.6 mL inert diluent vials), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "821331000168100",
+     "display": "Acam2000 (50 x vaccine vials, 50 x 0.6 mL inert diluent vials), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "821301000168107",
+     "display": "Acam2000 (smallpox live vaccine) powder for injection, vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007131000168103",
+     "display": "Act-Hib"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007161000168106",
+     "display": "Act-Hib (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007171000168100",
+     "display": "Act-Hib (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1007141000168107",
+     "display": "Act-Hib (Haemophilus influenzae type b conjugate (PRP-T) vaccine) powder for injection, 10 microgram vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1480511000168105",
+     "display": "Act-Hib Needle Free (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1480521000168103",
+     "display": "Act-Hib Needle Free (1 x 10 microgram vaccine vial, 1 x 0.5 mL inert diluent syringe), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1530741000168103",
+     "display": "Act-Hib Needle Free (10 x 10 microgram vaccine vials, 10 x 0.5 mL inert diluent syringes), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1530751000168101",
+     "display": "Act-Hib Needle Free (10 x 10 microgram vaccine vials, 10 x 0.5 mL inert diluent syringes), 1 pack"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1480491000168100",
+     "display": "Act-Hib Needle Free (Haemophilus influenzae type b conjugate (PRP-T) vaccine) powder for injection, 10 microgram vial"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "PRPT",
+     "display": "ActHIB"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ADCL",
+     "display": "Adacel"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "73714011000036109",
+     "display": "Adacel"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789181000168106",
+     "display": "Adacel injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789201000168107",
+     "display": "Adacel injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789211000168105",
+     "display": "Adacel injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789231000168100",
+     "display": "Adacel injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789251000168106",
+     "display": "Adacel injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789261000168108",
+     "display": "Adacel injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789281000168104",
+     "display": "Adacel injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789291000168101",
+     "display": "Adacel injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789311000168102",
+     "display": "Adacel injection, 5 x 0.5 mL vials"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789321000168109",
+     "display": "Adacel injection, 5 x 0.5 mL vials"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ADPO",
+     "display": "Adacel Polio"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "73693011000036101",
+     "display": "Adacel Polio"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789421000168104",
+     "display": "Adacel Polio injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789441000168105",
+     "display": "Adacel Polio injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789451000168107",
+     "display": "Adacel Polio injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789501000168109",
+     "display": "Adacel Polio injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789521000168100",
+     "display": "Adacel Polio injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789531000168102",
+     "display": "Adacel Polio injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789471000168103",
+     "display": "Adacel Polio injection, 5 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1789481000168100",
+     "display": "Adacel Polio injection, 5 x 0.5 mL syringes"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "ADT",
+     "display": "ADT Booster"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "12781000168102",
+     "display": "ADT Booster"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790291000168109",
+     "display": "ADT Booster injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790311000168108",
+     "display": "ADT Booster injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790321000168101",
+     "display": "ADT Booster injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790341000168107",
+     "display": "ADT Booster injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790361000168106",
+     "display": "ADT Booster injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790371000168100",
+     "display": "ADT Booster injection, 0.5 mL vial"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790401000168102",
+     "display": "ADT Booster injection, 5 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790411000168104",
+     "display": "ADT Booster injection, 5 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790431000168109",
+     "display": "ADT Booster injection, 5 x 0.5 mL vials"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790441000168100",
+     "display": "ADT Booster injection, 5 x 0.5 mL vials"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "21291000168107",
+     "display": "ADT Vaccine"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790451000168103",
+     "display": "ADT Vaccine injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790461000168101",
+     "display": "ADT Vaccine injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1790471000168107",
+     "display": "ADT Vaccine injection, 0.5 mL syringe"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "AFLR",
+     "display": "Afluria Quad"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "AFLQUA",
+     "display": "Afluria Quad (NIP)",
+     "inactive": true
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "QUADAF",
+     "display": "Afluria Quad (Non-NIP)",
+     "inactive": true
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "899801000168108",
+     "display": "Afluria Quad 2017"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "899811000168106",
+     "display": "Afluria Quad 2017 injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "899831000168101",
+     "display": "Afluria Quad 2017 injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "899841000168105",
+     "display": "Afluria Quad 2017 injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "899851000168107",
+     "display": "Afluria Quad 2017 injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "899861000168109",
+     "display": "Afluria Quad 2017 injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121841000168107",
+     "display": "Afluria Quad 2018"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121891000168104",
+     "display": "Afluria Quad 2018 injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121911000168102",
+     "display": "Afluria Quad 2018 injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121921000168109",
+     "display": "Afluria Quad 2018 injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121941000168103",
+     "display": "Afluria Quad 2018 injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121951000168101",
+     "display": "Afluria Quad 2018 injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121961000168104",
+     "display": "Afluria Quad 2018 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121971000168105",
+     "display": "Afluria Quad 2018 Needle Free injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121981000168108",
+     "display": "Afluria Quad 2018 Needle Free injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1121991000168106",
+     "display": "Afluria Quad 2018 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1122001000168108",
+     "display": "Afluria Quad 2018 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294001000168105",
+     "display": "Afluria Quad 2019"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294731000168101",
+     "display": "Afluria Quad 2019 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294741000168105",
+     "display": "Afluria Quad 2019 Needle Free injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294751000168107",
+     "display": "Afluria Quad 2019 Needle Free injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294771000168103",
+     "display": "Afluria Quad 2019 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294781000168100",
+     "display": "Afluria Quad 2019 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294151000168108",
+     "display": "Afluria Quad 2019 with Needle injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294171000168104",
+     "display": "Afluria Quad 2019 with Needle injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294181000168101",
+     "display": "Afluria Quad 2019 with Needle injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294201000168100",
+     "display": "Afluria Quad 2019 with Needle injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1294211000168102",
+     "display": "Afluria Quad 2019 with Needle injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453681000168104",
+     "display": "Afluria Quad 2020"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453741000168104",
+     "display": "Afluria Quad 2020 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453751000168102",
+     "display": "Afluria Quad 2020 Needle Free injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453761000168100",
+     "display": "Afluria Quad 2020 Needle Free injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453771000168106",
+     "display": "Afluria Quad 2020 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453781000168109",
+     "display": "Afluria Quad 2020 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453691000168101",
+     "display": "Afluria Quad 2020 with Needle injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453701000168101",
+     "display": "Afluria Quad 2020 with Needle injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453711000168103",
+     "display": "Afluria Quad 2020 with Needle injection, 1 x 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453721000168105",
+     "display": "Afluria Quad 2020 with Needle injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1453731000168108",
+     "display": "Afluria Quad 2020 with Needle injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532031000168109",
+     "display": "Afluria Quad 2021"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532361000168104",
+     "display": "Afluria Quad 2021 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532371000168105",
+     "display": "Afluria Quad 2021 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532381000168108",
+     "display": "Afluria Quad 2021 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532391000168106",
+     "display": "Afluria Quad 2021 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532401000168108",
+     "display": "Afluria Quad 2021 Needle Free injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532681000168102",
+     "display": "Afluria Quad 2021 with Attached Needle injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532691000168104",
+     "display": "Afluria Quad 2021 with Attached Needle injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532701000168104",
+     "display": "Afluria Quad 2021 with Attached Needle injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532711000168101",
+     "display": "Afluria Quad 2021 with Attached Needle injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1532721000168108",
+     "display": "Afluria Quad 2021 with Attached Needle injection, 10 x 0.5 mL syringes"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1605341000168105",
+     "display": "Afluria Quad 2022"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1605361000168109",
+     "display": "Afluria Quad 2022 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1605371000168103",
+     "display": "Afluria Quad 2022 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "1605381000168100",
+     "display": "Afluria Quad 2022 Needle Free injection, 0.5 mL syringe"
+    },
+    {
+     "system": "https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats",
+     "code": "AGRPAL",
+     "display": "Agrippal",
+     "inactive": true
+    }
+   ]
   }
  },
  "valueSetBundle": {
   "resourceType": "Bundle",
   "type": "searchset",
-  "total": 6,
+  "total": 10,
   "entry": [
    {
     "resource": {
@@ -3311,6 +5789,46 @@
      "version": "1.0.2",
      "name": "AustralianMedication",
      "title": "Australian Medication",
+     "status": "active"
+    }
+   },
+   {
+    "resource": {
+     "resourceType": "ValueSet",
+     "url": "https://healthterminologies.gov.au/fhir/ValueSet/australian-vaccine-1",
+     "version": "1.0.1",
+     "name": "australian-vaccine",
+     "title": "Australian Vaccine",
+     "status": "active"
+    }
+   },
+   {
+    "resource": {
+     "resourceType": "ValueSet",
+     "url": "https://healthterminologies.gov.au/fhir/ValueSet/australian-vaccine-1",
+     "version": "1.0.2",
+     "name": "AustralianVaccine",
+     "title": "Australian Vaccine",
+     "status": "active"
+    }
+   },
+   {
+    "resource": {
+     "resourceType": "ValueSet",
+     "url": "https://healthterminologies.gov.au/fhir/ValueSet/australian-vaccine-2",
+     "version": "2.0.0",
+     "name": "australian-vaccine",
+     "title": "Australian Vaccine",
+     "status": "active"
+    }
+   },
+   {
+    "resource": {
+     "resourceType": "ValueSet",
+     "url": "https://healthterminologies.gov.au/fhir/ValueSet/australian-vaccine-2",
+     "version": "2.0.1",
+     "name": "AustralianVaccine",
+     "title": "Australian Vaccine",
      "status": "active"
     }
    }

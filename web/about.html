@@ -13,8 +13,9 @@
     <main id="main" class="prose">
       <h1>About</h1>
       <p class="lede">
-        This site answers one question about a SNOMED CT-AU (SCT-AU) or Australian Medicines Terminology (AMT) concept:
-        which reference sets and NCTS ValueSets contain it.
+        This site answers two questions about SNOMED CT-AU (SCT-AU) and Australian Medicines Terminology (AMT) content:
+        which reference sets and NCTS ValueSets contain a concept (Membership lookup), and what one of those sets
+        contains (Subset lookup).
       </p>
 
       <h2>Harvest</h2>
@@ -52,6 +53,12 @@
         <li>A concept that is in no harvested set is not in the index, so the site cannot tell a valid concept with
           no memberships from an identifier that does not exist. Use the Shrimp link on the result to check.</li>
         <li>The name shown for a concept is the display term the terminology server returned for it.</li>
+        <li>The Version Note on a ValueSet compares it with the other harvested ValueSets whose canonical URL differs
+          only in its final number, such as <code>australian-vaccine-1</code> and <code>australian-vaccine-2</code>.
+          The highest number is the current version. A later version that was not harvested is not known to this
+          site, and older minor versions of the same URL are not listed.</li>
+        <li>Subset lookup searches the SNOMED CT members of one set, as harvested. A text search matches the start of
+          words in the display term only, not synonyms.</li>
         <li>Name suggestions come live from the terminology server, so they can include concepts that are in no
           harvested set, and they stop working if that server is unavailable. Lookup by identifier is unaffected.</li>
       </ul>

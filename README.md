@@ -29,6 +29,11 @@ FHIR terminology server ──$expand──▶ harvest ──▶ build index ─
   retried with exponential backoff that honours `Retry-After`.
 - **Index.** `data/meta.json`, `data/sets.json` and 256 shards `data/index/<xx>.json`, where `<xx>` is the
   first two hex characters of SHA-1(SCTID). The page fetches `sets.json` and one shard per lookup.
+  `data/sets/<k>.json` holds each set's SNOMED CT members (`[code, display, inactive]`) for the Subset
+  lookup page, which fetches one such file when a subset is pinned.
+- **Version Note.** ValueSets whose canonical URLs differ only in the final number are generations of one
+  set. The highest is "Current version"; the others say "Later version exists". This is derived in the
+  browser from `sets.json` (`harvester/src/versions.ts`).
 - **Deploy.** The data ships only in the Pages artifact. The only commit a run makes is the marker, and
   only after a successful deploy, so a failed build is retried at the next poll.
 
@@ -44,7 +49,7 @@ behind these choices.
 | `harvester/src` | CLI (`poll`, `harvest`, `build-index`, `check-size`, `mark`, `summary`) and its modules |
 | `harvester/fixtures` | Synthetic feed and trimmed recorded FHIR responses used by every test |
 | `harvester/test` | Vitest unit and whole-run tests |
-| `web` | The site: Vite and plain TypeScript, a lookup page and an About page |
+| `web` | The site: Vite and plain TypeScript. Membership lookup, Subset lookup and About pages |
 | `e2e` | Playwright smoke tests, run against `vite preview` with fixture data |
 | `.github/workflows` | `update.yml` (poll, harvest, deploy) and `ci.yml` (tests) |
 | `.harvest/last-entry-id` | The marker: id of the feed entry behind the last successful deploy |

@@ -19,9 +19,16 @@ export async function buildIndex({ workDir, outDir, trigger }: BuildIndexOptions
   const index = new Map<string, IndexEntry>();
   let memberships = 0;
 
+  await rm(outDir, { recursive: true, force: true });
+  await mkdir(join(outDir, 'index'), { recursive: true });
+  await mkdir(join(outDir, 'sets'), { recursive: true });
+
   // Refsets come first in the manifest, so the PT shown is the SCT-AU edition's display where one exists.
   for (const set of manifest.sets) {
-    const members = JSON.parse(await readFile(join(workDir, 'members', `${set.k}.json`), 'utf8')) as Member[];
+    const raw = await readFile(join(workDir, 'members', `${set.k}.json`), 'utf8');
+    // The member list of each set, as harvested, for the Subset lookup page.
+    await writeFile(join(outDir, 'sets', `${set.k}.json`), raw);
+    const members = JSON.parse(raw) as Member[];
     for (const [code, display, inactive] of members) {
       let entry = index.get(code);
       if (!entry) index.set(code, (entry = { pt: display, a: 1, s: [] }));
@@ -35,8 +42,6 @@ export async function buildIndex({ workDir, outDir, trigger }: BuildIndexOptions
   const shards = new Map<string, Shard>(allShards().map((s) => [s, {}]));
   for (const [code, entry] of index) shards.get(shardOfSync(code))![code] = entry;
 
-  await rm(outDir, { recursive: true, force: true });
-  await mkdir(join(outDir, 'index'), { recursive: true });
   for (const [name, shard] of shards) await writeFile(join(outDir, 'index', `${name}.json`), JSON.stringify(shard));
   await writeFile(join(outDir, 'sets.json'), JSON.stringify(manifest.sets));
 

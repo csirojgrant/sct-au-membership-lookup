@@ -8,6 +8,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         index: resolve(import.meta.dirname, 'index.html'),
+        subset: resolve(import.meta.dirname, 'subset.html'),
         about: resolve(import.meta.dirname, 'about.html'),
       },
     },

@@ -63,7 +63,7 @@ test('L5: an inactive concept shows a banner and still lists its memberships', a
 
 test('L6: a concept in no set gets a clear message and a Shrimp link', async ({ page }) => {
   await lookUp(page, '138875005');
-  await expect(page.locator('#results')).toContainText(/Not in any of the 3 refsets and 2 ValueSets harvested on \d{1,2} \w+ \d{4}\./);
+  await expect(page.locator('#results')).toContainText(/Not in any of the 3 refsets and 4 ValueSets harvested on \d{1,2} \w+ \d{4}\./);
   await expect(page.getByRole('link', { name: /Check that this concept exists in Shrimp/ })).toBeVisible();
 });
 
@@ -115,7 +115,7 @@ test('type-ahead: typing a name asks the terminology server once and picking a s
 
   await input.press('ArrowDown');
   await input.press('ArrowDown');
-  await expect(input).toHaveAttribute('aria-activedescendant', 'suggestion-1');
+  await expect(input).toHaveAttribute('aria-activedescendant', 'code-option-1');
   await input.press('Enter');
   await expect(input).toHaveValue(OXYCODONE);
   await expect(page.locator('#concept-pt')).toHaveText('Oxycodone (WGR) 5 mg tablet');

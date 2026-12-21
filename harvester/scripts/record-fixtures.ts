@@ -13,6 +13,8 @@ const REFSETS = ['1050951000168102', '929360031000036100']; // Schedule 8; Trade
 const VALUESETS: [string, string[]][] = [
   ['australian-medication-1', []],
   ['adverse-reaction-type-1', []],
+  ['australian-vaccine-1', []], // two generations of one ValueSet, for the Version Note
+  ['australian-vaccine-2', []],
   ['australian-dhs-modified-pbs-item-1', []], // cannot be expanded on the endpoint (spike S2)
 ];
 

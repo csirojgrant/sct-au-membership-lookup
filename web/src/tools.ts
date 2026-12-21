@@ -14,7 +14,13 @@ export const TOOLS: Tool[] = [
     title: 'Membership lookup',
     description: 'Find every reference set and NCTS ValueSet that contains a concept.',
   },
+  {
+    route: './subset.html',
+    title: 'Subset lookup',
+    description: 'Pick one reference set or ValueSet and search within its members.',
+  },
 ];
+export const SUBSET_ROUTE = TOOLS[1]!.route;
 
 export const SITE_TITLE = 'SCT-AU and AMT tools';
 export const ABOUT_ROUTE = './about.html';

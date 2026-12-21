@@ -73,11 +73,13 @@ describe('harvest (U3, U5)', () => {
     expect(valuesets.map((s) => [s.url, s.version])).toEqual([
       [`${VS}adverse-reaction-type-1`, '1.0.2'],
       [`${VS}australian-medication-1`, '1.0.2'],
+      [`${VS}australian-vaccine-1`, '1.0.2'],
+      [`${VS}australian-vaccine-2`, '2.0.1'],
     ]);
     expect(manifest.failures).toHaveLength(1);
     expect(manifest.failures[0]).toMatchObject({ ref: `${VS}australian-dhs-modified-pbs-item-1`, version: '1.0.2' });
     expect(manifest.failures[0]!.reason).toMatch(/^HTTP 404: .*could not be resolved/);
-    expect(manifest.sets.map((s) => s.k)).toEqual([0, 1, 2, 3, 4]);
+    expect(manifest.sets.map((s) => s.k)).toEqual([0, 1, 2, 3, 4, 5, 6]);
     expect(manifest.sctVersion).toBe('http://snomed.info/sct/32506021000036107/version/20261130');
   });
 
@@ -94,7 +96,7 @@ describe('harvest (U3, U5)', () => {
 
   it('dry run lists the sets without writing anything', async () => {
     const manifest = await harvest({ client: clientFor(createFixtureFetch()), cfg, workDir: join(dir, 'work'), dryRun: true });
-    expect(manifest.sets).toHaveLength(5);
+    expect(manifest.sets).toHaveLength(7);
     expect(manifest.sets[0]!.total).toBeGreaterThan(0);
     await expect(readFile(join(dir, 'work', 'harvest.json'))).rejects.toThrow();
   });
@@ -122,7 +124,7 @@ describe('index (AT-1, AT-1b)', () => {
 
     const meta = await readJson<Meta>('site', 'data', 'meta.json');
     expect(meta.trigger).toEqual({ entryId: NEW_ENTRY, title: 'SNOMED CT-AU 30 November 2026' });
-    expect(meta.counts).toMatchObject({ refsets: 3, valuesets: 2 });
+    expect(meta.counts).toMatchObject({ refsets: 3, valuesets: 4 });
     expect(meta.failures).toHaveLength(1);
 
     const sets = await readJson<SetRecord[]>('site', 'data', 'sets.json');
@@ -135,6 +137,12 @@ describe('index (AT-1, AT-1b)', () => {
       expect.arrayContaining(['1050951000168102', '929360031000036100', `${VS}australian-medication-1`]),
     );
     expect(sets.find((s) => s.id === '1050951000168102')!.title).toBe('Schedule 8 medications reference set');
+
+    // Each set's member list ships too, for the Subset lookup page.
+    const schedule8 = sets.find((s) => s.id === '1050951000168102')!;
+    const members = await readJson<[string, string, number][]>('site', 'data', 'sets', `${schedule8.k}.json`);
+    expect(members).toHaveLength(schedule8.sct);
+    expect(members).toContainEqual([OXYCODONE, 'Oxycodone (WGR) 5 mg tablet', 0]);
   });
 
   it('flags inactive concepts', async () => {

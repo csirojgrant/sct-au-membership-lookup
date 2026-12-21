@@ -82,10 +82,16 @@ A lookup fetches `sets.json` and one shard. The site is far below the 800 MB gua
 
 - **AT-1b is confirmed.** 933477721000036102 is in `australian-medication-1` (checked with `$validate-code`
   and again in the built index, which lists it in 2 refsets and 8 ValueSets).
-- **The ValueSet resources on this endpoint were last updated on 19 December 2023.** The SNOMED CT content
-  is current, so expansions reflect the November 2026 release, but ValueSets that NCTS has published or
-  revised since late 2023 may be missing or at an older version here. This needs checking with whoever
-  runs the endpoint; it affects what "all NCTS ValueSets" means on the site.
+- **ValueSet resources on this endpoint are kept up to date.** Of the 299 NCTS ValueSet resources, 269
+  carry a `lastUpdated` of 19 December 2023, which looks like a bulk load, and the other 30 were updated
+  between January 2024 and July 2026 (checked 21 December 2026). An earlier version of this note said all
+  of them dated from December 2023; that was wrong, based on the first few results only.
+- **What is and is not harvested.** The endpoint has 299 NCTS ValueSet resources for 210 canonical URLs;
+  the 89 others are older minor versions of the same URLs and are skipped. Under `Reference set` there
+  are 302 concepts, of which 179 are simple-type refsets; the rest are map, language, association and
+  other types, plus grouping concepts, and are out of scope. The site therefore holds 179 + 208 = 387 sets.
+- **Per-set member files.** Shipping each set's member list for the Subset lookup page adds about 290 MB
+  (387 files, the largest about 20 MB before compression), taking the site to roughly 350 MB.
 - Expansions flag inactive members with `inactive: true` when `activeOnly=false` is sent. This is where
   the index's active flag comes from. ValueSet expansions follow each ValueSet's own rules about
   inactive concepts, so the flag relies mainly on the refset expansions.

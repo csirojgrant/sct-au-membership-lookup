@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Subset lookup · SCT-AU and AMT tools</title>
+    <meta name="description" content="Pick one SNOMED CT-AU reference set or NCTS ValueSet and search within its members." />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header id="site-header"></header>
+    <main id="main">
+      <h1>Subset lookup</h1>
+      <p class="lede">Pick one reference set or NCTS ValueSet, then search within its members.</p>
+
+      <form id="picker" novalidate>
+        <label for="set">Reference set or ValueSet</label>
+        <div class="field-row">
+          <div class="combo wide">
+            <input id="set" name="set" type="text" autocomplete="off" spellcheck="false" maxlength="200"
+                   aria-describedby="set-hint set-error" />
+          </div>
+        </div>
+        <p id="set-hint" class="hint">
+          Type part of a name, a refset SCTID or a ValueSet URL, such as vaccine, and pick a subset from the list.
+        </p>
+        <p id="set-error" class="error" role="alert"></p>
+      </form>
+
+      <section id="pinned" aria-label="Pinned subset" hidden></section>
+
+      <form id="member-form" novalidate hidden>
+        <label for="q">Search within this subset</label>
+        <div class="field-row">
+          <div class="combo">
+            <input id="q" name="q" type="text" autocomplete="off" spellcheck="false" maxlength="100" aria-describedby="q-hint" />
+          </div>
+          <button type="submit">Search</button>
+          <button type="button" id="clear" class="secondary">Clear</button>
+        </div>
+        <p id="q-hint" class="hint">Enter an SCTID or part of a name. Leave it blank to list the first 50 members.</p>
+      </form>
+
+      <p id="status" class="sr-only" role="status"></p>
+      <section id="results" aria-label="Members"></section>
+    </main>
+    <footer id="site-footer"></footer>
+    <script type="module" src="./src/subset.ts"></script>
+  </body>
+</html>
