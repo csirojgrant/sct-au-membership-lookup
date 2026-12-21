@@ -64,7 +64,10 @@ export function versionNote(set: SetRecord, info: VersionInfo | undefined): Node
     btn.setAttribute('aria-expanded', String(isOpen()));
     if (!isOpen()) pinned = false;
   });
-  window.addEventListener('scroll', () => isOpen() && pop.hidePopover(), { passive: true });
+  // Keep the pop-up attached to its button when the page or the table scrolls. (Closing it on scroll
+  // would also close it when the browser scrolls a newly focused button into view.)
+  window.addEventListener('scroll', () => isOpen() && place(), { passive: true, capture: true });
+  window.addEventListener('resize', () => isOpen() && place(), { passive: true });
 
   return h('span', { class: 'note' }, btn, pop);
 }
