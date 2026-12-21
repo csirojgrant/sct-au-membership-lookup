@@ -111,7 +111,17 @@ test('Subset lookup: pick a subset by name, and find it still pinned after visit
   await expect(page.locator('#pinned-title')).toHaveText('Australian Vaccine');
   await expect(page.locator('#pinned')).toContainText(`${VS}australian-vaccine-1`);
   await expect(page.locator('#pinned').getByRole('button', { name: 'Later version exists' })).toBeVisible();
-  await expect(page.locator('#pinned')).toContainText(/codes? (is|are) from other code systems/);
+  // Codes from every code system are listed, each with its code system.
+  const AIR = 'https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats';
+  await expect(page.locator('#pinned-systems')).toContainText(/http:\/\/snomed\.info\/sct \d+ codes/);
+  await expect(page.locator('#pinned-systems')).toContainText(new RegExp(`${AIR.replaceAll('.', '\\.')} 10 codes`));
+  await page.getByLabel('Search within this subset').fill('abrsv');
+  await page.getByRole('button', { name: 'Search' }).click();
+  const row = page.getByRole('table', { name: 'Members of Australian Vaccine' }).locator('tbody tr');
+  await expect(row).toHaveCount(1);
+  await expect(row).toContainText('ABRYSVO');
+  await expect(row).toContainText(AIR);
+  await expect(page.getByRole('table', { name: 'Members of Australian Vaccine' }).getByRole('columnheader')).toHaveText(['Name', 'Code', 'Code system', 'Status']);
   await page.getByLabel('Search within this subset').fill('oxycodone');
   await page.getByRole('button', { name: 'Search' }).click();
   await expect(page.locator('#summary')).toContainText('for “oxycodone”');

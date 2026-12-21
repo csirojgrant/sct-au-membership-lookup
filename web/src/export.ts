@@ -1,6 +1,7 @@
-// CSV and JSON exports (L7): a concept's memberships, and the members of one subset.
-import type { Member, Meta, SetRecord } from '../../harvester/src/model.ts';
-import type { LookupResult } from './data.ts';
+// CSV and JSON exports (L7): a code's memberships, and the members of one subset.
+import { systemOf, type Member, type Meta, type SetRecord } from '../../harvester/src/model.ts';
+import type { Match } from './data.ts';
+import type { VersionInfo } from '../../harvester/src/versions.ts';
 
 const cell = (v: string | number): string => {
   let s = String(v);
@@ -10,38 +11,46 @@ const cell = (v: string | number): string => {
 };
 const csv = (rows: (string | number)[][]): string => rows.map((cells) => cells.map(cell).join(',')).join('\r\n') + '\r\n';
 
-export function toCsv(r: LookupResult): string {
-  const header = ['concept_id', 'concept_term', 'concept_active', 'set_type', 'set_name', 'set_id_or_url', 'set_version', 'set_version_note', 'set_status', 'set_size'];
+/** One code's memberships, with what is needed to describe them. */
+export interface MembershipExport {
+  match: Match;
+  versions: Map<number, VersionInfo>;
+  meta: Meta;
+}
+
+export function toCsv({ match: r, versions }: MembershipExport): string {
+  const header = ['concept_id', 'code_system', 'concept_term', 'concept_active', 'set_type', 'set_name', 'set_id_or_url', 'set_version', 'set_version_note', 'set_status', 'set_size'];
   const row = (s: SetRecord) => [
-    r.sctid,
-    r.entry?.pt ?? '',
-    r.entry?.a === 1 ? 'true' : 'false',
+    r.code,
+    r.system,
+    r.entry.pt,
+    r.entry.a === 1 ? 'true' : 'false',
     s.kind,
     s.title,
     s.id ?? s.url ?? '',
     s.version ?? '',
-    r.versions.get(s.k)?.note ?? '',
+    versions.get(s.k)?.note ?? '',
     s.status ?? '',
     s.total,
   ];
   return csv([header, ...[...r.refsets, ...r.valuesets].map(row)]);
 }
 
-export function toJson(r: LookupResult): string {
+export function toJson({ match: r, versions, meta }: MembershipExport): string {
   const set = (s: SetRecord) => ({
     name: s.title,
     id: s.id,
     url: s.url,
     version: s.version,
-    versionNote: r.versions.get(s.k)?.note,
+    versionNote: versions.get(s.k)?.note,
     status: s.status,
     size: s.total,
   });
   return JSON.stringify(
     {
-      concept: { id: r.sctid, term: r.entry?.pt ?? null, active: r.entry ? r.entry.a === 1 : null },
-      harvestedAt: r.meta.harvestedAt,
-      trigger: r.meta.trigger.title,
+      concept: { id: r.code, system: r.system, term: r.entry.pt, active: r.entry.a === 1 },
+      harvestedAt: meta.harvestedAt,
+      trigger: meta.trigger.title,
       refsets: r.refsets.map(set),
       valuesets: r.valuesets.map(set),
     },
@@ -61,9 +70,9 @@ export interface SubsetExport {
 }
 
 export function subsetToCsv(x: SubsetExport): string {
-  const header = ['set_type', 'set_name', 'set_id_or_url', 'set_version', 'concept_id', 'concept_term', 'concept_active'];
+  const header = ['set_type', 'set_name', 'set_id_or_url', 'set_version', 'concept_id', 'concept_term', 'code_system', 'concept_active'];
   const fixed = [x.set.kind, x.set.title, x.set.id ?? x.set.url ?? '', x.set.version ?? ''];
-  return csv([header, ...x.members.map(([code, term, inactive]) => [...fixed, code, term, inactive ? 'false' : 'true'])]);
+  return csv([header, ...x.members.map((m) => [...fixed, m[0], m[1], systemOf(m), m[2] ? 'false' : 'true'])]);
 }
 
 export function subsetToJson(x: SubsetExport): string {
@@ -75,7 +84,7 @@ export function subsetToJson(x: SubsetExport): string {
       trigger: x.meta.trigger.title,
       query: x.query || null,
       count: x.members.length,
-      members: x.members.map(([id, term, inactive]) => ({ id, term, active: !inactive })),
+      members: x.members.map((m) => ({ id: m[0], term: m[1], system: systemOf(m), active: !m[2] })),
     },
     null,
     1,

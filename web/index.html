@@ -13,8 +13,8 @@
     <main id="main">
       <h1>Concept membership lookup</h1>
       <p class="lede">
-        Enter a SNOMED CT-AU or AMT concept identifier, or start typing its name, to see every reference set and
-        NCTS ValueSet that contains it.
+        Enter a SNOMED CT-AU or AMT concept identifier, a code from another code system, or start typing a name, to
+        see every reference set and NCTS ValueSet that contains it.
       </p>
 
       <form id="lookup-form" novalidate>
@@ -28,8 +28,8 @@
           <button type="button" id="clear" class="secondary">Clear</button>
         </div>
         <p id="code-hint" class="hint">
-          Enter an SCTID such as 933477721000036102, or type at least 3 letters of a name, such as aspirin, and pick
-          a concept from the list.
+          Enter an SCTID such as 933477721000036102 or another code exactly as written, such as BCG, and press Look up.
+          Or type at least 3 letters of a name, such as aspirin, and pick a concept from the list.
         </p>
         <p id="code-error" class="error" role="alert"></p>
       </form>

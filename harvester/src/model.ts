@@ -13,7 +13,7 @@ export interface SetRecord {
   status?: string;
   /** Size of the full expansion, all code systems. */
   total: number;
-  /** Number of SNOMED CT codes indexed from this set. */
+  /** Number of SNOMED CT codes in this set; the rest are from other code systems. */
   sct: number;
 }
 
@@ -38,17 +38,27 @@ export interface Meta {
   sctVersion?: string;
   counts: { refsets: number; valuesets: number; concepts: number; memberships: number };
   failures: Failure[];
+  /** Every code system that has a code in a harvested set, SNOMED CT first. */
+  systems: string[];
 }
 
 export interface IndexEntry {
   pt: string;
   a: 0 | 1;
   s: number[];
+  /** Code system URI. Left out for SNOMED CT, which is nearly every entry. */
+  y?: string;
 }
-export type Shard = Record<string, IndexEntry>;
+/** Keyed by code. A code that exists in more than one code system has one entry per system. */
+export type Shard = Record<string, IndexEntry | IndexEntry[]>;
 
-/** One harvested member: [code, display, inactive]. */
-export type Member = [string, string, 0 | 1];
+/**
+ * One harvested member: [code, display, inactive, code system].
+ * The code system is left out when it is SNOMED CT, which keeps the files about a third smaller.
+ */
+export type Member = [code: string, display: string, inactive: 0 | 1, system?: string];
+export const SCT_SYSTEM = 'http://snomed.info/sct';
+export const systemOf = (m: Member): string => m[3] ?? SCT_SYSTEM;
 
 /** Intermediate output of `harvest`, input of `build-index`. */
 export interface HarvestManifest {

@@ -29,18 +29,18 @@ test('AT-1b: Oxycodone (WGR) 5 mg tablet is in the australian-medication-1 Value
   await expect(row).toContainText('active');
 });
 
-test('AT-2: a changed last digit is rejected before lookup', async ({ page }) => {
-  const dataRequests: string[] = [];
-  page.on('request', (r) => r.url().includes('/data/index/') && dataRequests.push(r.url()));
+// Codes from other code systems can be all digits too, so an SCTID is only checked once the code is found
+// to be in no set.
+test('AT-2: a changed last digit is rejected as an invalid SCTID', async ({ page }) => {
   await lookUp(page, '933477721000036103');
   await expect(page.getByRole('alert')).toContainText('Invalid check digit');
   await expect(page.locator('#results')).toBeEmpty();
-  expect(dataRequests).toEqual([]);
+  await expect(page).not.toHaveURL(/code=/);
 });
 
-test('AT-3: letters, empty input and 19 digits are rejected with an input error', async ({ page }) => {
+test('AT-3: unknown letters, empty input and 19 digits are rejected with an input error', async ({ page }) => {
   for (const [value, message] of [
-    ['abc', 'digits only'],
+    ['abc', '“abc” is not a code in any harvested set'],
     ['', 'Enter an SCTID'],
     ['9334777210000361020', '6 to 18 digits'],
   ] as const) {
@@ -88,10 +88,17 @@ test('S1, S2: the About page and footer show the harvest date, trigger entry and
 test('type-ahead: typing a name asks the terminology server once and picking a suggestion runs the lookup', async ({ page }) => {
   const searches: string[] = [];
   await page.route('**/ValueSet/$expand**', async (route) => {
-    const url = new URL(route.request().url());
-    searches.push(url.searchParams.get('filter') ?? '');
-    expect(url.searchParams.get('count')).toBe('5');
-    expect(url.searchParams.get('url')).toBe('http://snomed.info/sct/32506021000036107?fhir_vs');
+    // One POST searches SNOMED CT-AU and the ValueSets that hold codes from other code systems.
+    expect(route.request().method()).toBe('POST');
+    const params = (route.request().postDataJSON() as { parameter: { name: string; valueString?: string; valueInteger?: number; resource?: { compose: { include: { system?: string; version?: string; valueSet?: string[] }[] } } }[] }).parameter;
+    const param = (name: string) => params.find((p) => p.name === name)!;
+    searches.push(param('filter').valueString ?? '');
+    expect(param('count').valueInteger).toBe(5);
+    expect(param('valueSet').resource!.compose.include).toEqual([
+      { system: 'http://snomed.info/sct', version: 'http://snomed.info/sct/32506021000036107' },
+      { valueSet: ['https://healthterminologies.gov.au/fhir/ValueSet/australian-vaccine-1|1.0.2'] },
+      { valueSet: ['https://healthterminologies.gov.au/fhir/ValueSet/australian-vaccine-2|2.0.1'] },
+    ]);
     await route.fulfill({
       contentType: 'application/fhir+json',
       body: JSON.stringify({
@@ -120,6 +127,49 @@ test('type-ahead: typing a name asks the terminology server once and picking a s
   await expect(input).toHaveValue(OXYCODONE);
   await expect(page.locator('#concept-pt')).toHaveText('Oxycodone (WGR) 5 mg tablet');
   await expect(page.getByRole('listbox', { name: 'Matching concepts' })).toBeHidden();
+});
+
+const AIR = 'https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats';
+
+test('a code from another code system is looked up like any other, and names its code system', async ({ page }) => {
+  await lookUp(page, 'ABRSV');
+  await expect(page.locator('#concept-pt')).toHaveText('ABRYSVO');
+  await expect(page.locator('#concept-system')).toHaveText(AIR);
+  await expect(page.locator('#summary')).toHaveText('Found in 0 refsets and 2 ValueSets.');
+  await expect(page.getByRole('link', { name: /View concept in Shrimp/ })).toHaveCount(0);
+  const valuesets = page.getByRole('table', { name: 'NCTS ValueSets containing this concept' });
+  await expect(valuesets.getByRole('row').filter({ hasText: 'https://healthterminologies.gov.au/fhir/ValueSet/australian-vaccine-2' })).toContainText('Current version');
+  await expect(page).toHaveURL(/\?code=ABRSV$/);
+
+  const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download CSV' }).click()]);
+  const csv = (await (await import('node:fs/promises')).readFile(await download.path(), 'utf8')).split('\r\n');
+  expect(csv[0]).toContain('concept_id,code_system,concept_term');
+  expect(csv[1]).toContain(`ABRSV,${AIR},ABRYSVO,true,valueset`);
+});
+
+test('type-ahead: a suggestion from another code system shows its code system and runs the lookup', async ({ page }) => {
+  await page.route('**/ValueSet/$expand**', (route) =>
+    route.fulfill({
+      contentType: 'application/fhir+json',
+      body: JSON.stringify({
+        resourceType: 'ValueSet',
+        expansion: {
+          contains: [
+            { system: 'http://snomed.info/sct', code: '1304201000168105', display: 'Abrysvo', designation: [{ use: { code: '900000000000003001' }, value: 'Abrysvo (trade product)' }] },
+            { system: AIR, code: 'ABRSV', display: 'ABRYSVO' },
+          ],
+        },
+      }),
+    }),
+  );
+  await page.goto('./');
+  await page.getByRole('combobox').pressSequentially('abrys', { delay: 30 });
+  const options = page.getByRole('listbox', { name: 'Matching concepts' }).getByRole('option');
+  await expect(options).toHaveCount(2);
+  await expect(options.nth(1)).toContainText('AIR vaccine code');
+  await options.nth(1).click();
+  await expect(page.locator('#concept-pt')).toHaveText('ABRYSVO');
+  await expect(page.locator('#concept-system')).toHaveText(AIR);
 });
 
 test('type-ahead: an identifier being typed is not sent to the terminology server', async ({ page }) => {

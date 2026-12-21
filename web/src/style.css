@@ -488,3 +488,21 @@ code {
 [hidden] {
   display: none !important;
 }
+/* Code systems */
+.concept-meta .system {
+  color: var(--muted);
+  font-size: 0.925rem;
+}
+.concept-meta code,
+#pinned-systems code,
+td code {
+  overflow-wrap: anywhere;
+}
+.system-line {
+  display: block;
+}
+#results hr {
+  margin: 2rem 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+}

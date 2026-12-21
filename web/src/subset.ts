@@ -1,6 +1,6 @@
 // Subset lookup page: pin one refset or ValueSet, then search within its members.
 // Everything is read from the prebuilt files; the terminology server is not called.
-import type { Member, Meta, SetRecord } from '../../harvester/src/model.ts';
+import { SCT_SYSTEM, systemOf, type Member, type Meta, type SetRecord } from '../../harvester/src/model.ts';
 import { versionInfo, type VersionInfo } from '../../harvester/src/versions.ts';
 import { attachCombobox } from './combobox.ts';
 import { findSet, formatNumber, loadMembers, loadMeta, loadSets, setRef } from './data.ts';
@@ -118,11 +118,23 @@ function renderPinned(s: SetRecord): void {
             ...fact('Status', s.status ?? ''),
           ]),
       ...fact(s.kind === 'refset' ? 'Members' : 'Expansion size', formatNumber(s.total)),
+      ...fact(other > 0 && s.sct > 0 ? 'Code systems' : 'Code system', h('span', { id: 'pinned-systems' }, other === 0 ? h('code', {}, SCT_SYSTEM) : 'Loading…')),
     ),
-    ...(other > 0
-      ? [h('p', { class: 'hint' }, `${plural(other, 'code is', 'codes are')} from other code systems and cannot be searched here. ${plural(s.sct, 'SNOMED CT code is', 'SNOMED CT codes are')} listed.`)]
-      : []),
     h('div', { class: 'actions' }, button('Change subset', () => unpin('push'))),
+  );
+}
+
+/** Lists the code systems the pinned subset draws on, with the number of codes from each. */
+function renderSystems(members: Member[]): void {
+  const counts = new Map<string, number>();
+  for (const m of members) counts.set(systemOf(m), (counts.get(systemOf(m)) ?? 0) + 1);
+  const el = document.getElementById('pinned-systems');
+  if (!el || counts.size === 0) return;
+  const several = counts.size > 1;
+  el.replaceChildren(
+    ...[...counts]
+      .sort((a, b) => b[1] - a[1])
+      .map(([system, n]) => h('span', { class: 'system-line' }, h('code', {}, system), ...(several ? [` ${plural(n, 'code', 'codes')}`] : []))),
   );
 }
 
@@ -150,6 +162,7 @@ async function pin(ref: string, q: string | undefined, how: 'push' | 'replace' |
     const members: Member[] = await loadMembers(s.k);
     if (token !== loadToken) return;
     index = indexMembers(members);
+    renderSystems(members);
     if (q === undefined) {
       resultsEl.replaceChildren();
       statusEl.textContent = `Pinned ${s.title}.`;
@@ -192,10 +205,12 @@ function renderResults(q: string): void {
 
   const rows = (from: number, to: number) =>
     found.slice(from, to).map((i) => {
-      const [code, term, inactive] = ix.members[i]!;
+      const member = ix.members[i]!;
+      const [code, term, inactive] = member;
       return [
         term || '(no display term)',
-        h('a', { href: `./?code=${code}`, title: 'Show every set that contains this concept' }, code),
+        h('a', { href: `./?code=${encodeURIComponent(code)}`, title: 'Show every set that contains this code' }, code),
+        h('code', {}, systemOf(member)),
         inactive ? h('span', { class: 'badge inactive' }, 'Inactive') : 'Active',
       ];
     });
@@ -204,7 +219,7 @@ function renderResults(q: string): void {
   const more = button(`Show ${PAGE} more`, () => {
     const next = Math.min(shown + PAGE, found.length);
     const body = resultsEl.querySelector('tbody')!;
-    const extra = table('', ['', '', ''], rows(shown, next), false).querySelector('tbody')!;
+    const extra = table('', ['', '', '', ''], rows(shown, next), false).querySelector('tbody')!;
     body.append(...extra.children);
     shown = next;
     describe();
@@ -215,7 +230,7 @@ function renderResults(q: string): void {
     summary.textContent =
       found.length === 0
         ? blank
-          ? 'This subset has no SNOMED CT members.'
+          ? 'This subset has no members.'
           : `No members match “${q.trim()}”.`
         : shown < found.length
           ? `Showing the first ${formatNumber(shown)} of ${of}${tail}. There are more.`
@@ -231,7 +246,7 @@ function renderResults(q: string): void {
   resultsEl.replaceChildren(
     h('h3', {}, blank ? 'Members' : 'Matching members'),
     summary,
-    ...(found.length ? [table(`Members of ${set.title}`, ['Name', 'SCTID', 'Status'], rows(0, shown), false), h('div', { class: 'actions' }, more)] : []),
+    ...(found.length ? [table(`Members of ${set.title}`, ['Name', 'Code', 'Code system', 'Status'], rows(0, shown), false), h('div', { class: 'actions' }, more)] : []),
     ...(found.length
       ? [
           h(

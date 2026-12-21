@@ -78,4 +78,21 @@ describe('search within a subset', () => {
     expect(names('1000036')).toEqual(['Oxycodone', 'Oxycodone (WGR) 5 mg tablet', 'Paracetamol + codeine']);
     expect(names('999999')).toEqual([]);
   });
+
+  it('finds codes from any code system, by code or by name', () => {
+    const AIR = 'https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats';
+    const mixed: Member[] = [
+      ['BCG', 'BCG vaccine', 0, AIR],
+      ['BEXO', 'Bexsero', 0, AIR],
+      ['59411000168102', 'Oncotice BCG', 0],
+      ['B', 'Something else', 0, AIR],
+    ];
+    const mx = indexMembers(mixed);
+    const codes = (q: string) => searchMembers(mx, q).map((i) => mixed[i]![0]);
+    expect(codes('bcg')).toEqual(['BCG', '59411000168102']); // the code itself first, then names
+    expect(codes('be')).toEqual(['BEXO']);
+    expect(codes('b')).toEqual(['B', 'BCG', 'BEXO', '59411000168102']);
+    expect(codes('bexsero')).toEqual(['BEXO']);
+    expect(codes('5941')).toEqual(['59411000168102']);
+  });
 });

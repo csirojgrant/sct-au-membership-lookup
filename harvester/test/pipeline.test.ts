@@ -7,13 +7,14 @@ import { shardOfSync } from '../src/buildIndex.ts';
 import { createFixtureFetch, FIXTURE_CONFIG, loadEndpointFixture, loadFixtureFeed, type FixtureFetch } from '../src/fixtureEndpoint.ts';
 import { compareVersions, expandAll, harvest, refsetUrl } from '../src/harvest.ts';
 import { createClient, type FetchLike } from '../src/http.ts';
-import type { Meta, SetRecord, Shard } from '../src/model.ts';
+import type { IndexEntry, Member, Meta, SetRecord, Shard } from '../src/model.ts';
 import { runPipeline } from '../src/pipeline.ts';
 import { readMarker } from '../src/poll.ts';
 
 const cfg = FIXTURE_CONFIG;
 const VS = cfg.vsUrlPrefix;
 const OXYCODONE = '933477721000036102';
+const OTHER = 'http://example.org/other-codes';
 const NEW_ENTRY = 'urn:uuid:00000000-0000-4000-8000-000020261130';
 
 let dir: string;
@@ -83,15 +84,18 @@ describe('harvest (U3, U5)', () => {
     expect(manifest.sctVersion).toBe('http://snomed.info/sct/32506021000036107/version/20261130');
   });
 
-  it('counts codes from other code systems but does not index them', async () => {
+  it('keeps codes from other code systems, each with its code system', async () => {
     const endpoint = loadEndpointFixture();
     const key = `${VS}australian-medication-1|1.0.2`;
-    endpoint.expansions[key]!.contains!.push({ system: 'http://www.mims.com.au/codes', code: '12345', display: 'A MIMS code' });
+    endpoint.expansions[key]!.contains!.push({ system: OTHER, code: '12345', display: 'A code from elsewhere' });
     const manifest = await harvest({ client: clientFor(createFixtureFetch({ endpoint })), cfg, workDir: join(dir, 'work') });
     const med = manifest.sets.find((s) => s.url === `${VS}australian-medication-1`)!;
     expect(med.total).toBe(med.sct + 1);
-    const members = await readJson<[string, string, number][]>('work', 'members', `${med.k}.json`);
-    expect(members.some(([code]) => code === '12345')).toBe(false);
+    const members = await readJson<Member[]>('work', 'members', `${med.k}.json`);
+    expect(members).toHaveLength(med.total);
+    expect(members).toContainEqual(['12345', 'A code from elsewhere', 0, OTHER]);
+    // SNOMED CT is the default and is not written out.
+    expect(members).toContainEqual([OXYCODONE, 'Oxycodone (WGR) 5 mg tablet', 0]);
   });
 
   it('dry run lists the sets without writing anything', async () => {
@@ -129,7 +133,8 @@ describe('index (AT-1, AT-1b)', () => {
 
     const sets = await readJson<SetRecord[]>('site', 'data', 'sets.json');
     const shard = await readJson<Shard>('site', 'data', 'index', `${shardOfSync(OXYCODONE)}.json`);
-    const entry = shard[OXYCODONE]!;
+    const entry = shard[OXYCODONE] as IndexEntry;
+    expect(entry.y).toBeUndefined(); // SNOMED CT
     expect(entry.pt).toBe('Oxycodone (WGR) 5 mg tablet');
     expect(entry.a).toBe(1);
     const containing = entry.s.map((k) => sets[k]!);
@@ -140,16 +145,43 @@ describe('index (AT-1, AT-1b)', () => {
 
     // Each set's member list ships too, for the Subset lookup page.
     const schedule8 = sets.find((s) => s.id === '1050951000168102')!;
-    const members = await readJson<[string, string, number][]>('site', 'data', 'sets', `${schedule8.k}.json`);
-    expect(members).toHaveLength(schedule8.sct);
+    const members = await readJson<Member[]>('site', 'data', 'sets', `${schedule8.k}.json`);
+    expect(members).toHaveLength(schedule8.total);
     expect(members).toContainEqual([OXYCODONE, 'Oxycodone (WGR) 5 mg tablet', 0]);
+  });
+
+  it('indexes codes from every code system, and keeps apart the same code in two systems', async () => {
+    const AIR = 'https://www.humanservices.gov.au/organisations/health-professionals/enablers/air-vaccine-code-formats';
+    const endpoint = loadEndpointFixture();
+    // The same code as Oxycodone (WGR), in another code system.
+    endpoint.expansions[`${VS}adverse-reaction-type-1|1.0.2`]!.contains!.push({ system: OTHER, code: OXYCODONE, display: 'Same code, other system' });
+    await run(createFixtureFetch({ endpoint })).promise;
+
+    const meta = await readJson<Meta>('site', 'data', 'meta.json');
+    expect(meta.systems).toEqual(['http://snomed.info/sct', OTHER, AIR]);
+
+    const sets = await readJson<SetRecord[]>('site', 'data', 'sets.json');
+    const urls = (e: IndexEntry) => e.s.map((k) => sets[k]!.url ?? sets[k]!.id);
+
+    // A vaccine code from the Australian Immunisation Register.
+    const air = (await readJson<Shard>('site', 'data', 'index', `${shardOfSync('ABRSV')}.json`))['ABRSV'] as IndexEntry;
+    expect(air).toMatchObject({ pt: 'ABRYSVO', a: 1, y: AIR });
+    expect(urls(air)).toEqual([`${VS}australian-vaccine-1`, `${VS}australian-vaccine-2`]);
+
+    const both = (await readJson<Shard>('site', 'data', 'index', `${shardOfSync(OXYCODONE)}.json`))[OXYCODONE] as IndexEntry[];
+    expect(both).toHaveLength(2);
+    expect(both[0]!.y).toBeUndefined();
+    expect(both[0]!.pt).toBe('Oxycodone (WGR) 5 mg tablet');
+    expect(both[1]).toMatchObject({ pt: 'Same code, other system', y: OTHER });
+    expect(urls(both[1]!)).toEqual([`${VS}adverse-reaction-type-1`]);
+    expect(urls(both[0]!)).not.toContain(`${VS}adverse-reaction-type-1`);
   });
 
   it('flags inactive concepts', async () => {
     await run(createFixtureFetch()).promise;
     const inactive = loadEndpointFixture().expansions[refsetUrl(cfg, '933600531000036100')]!.contains!.find((c) => c.inactive)!;
     const shard = await readJson<Shard>('site', 'data', 'index', `${shardOfSync(inactive.code)}.json`);
-    expect(shard[inactive.code]!.a).toBe(0);
+    expect((shard[inactive.code] as IndexEntry).a).toBe(0);
   });
 });
 

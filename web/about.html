@@ -46,8 +46,9 @@
         <li>Only the most recent harvest is shown. There is no history and no comparison between releases.</li>
         <li>The harvest takes whatever the terminology server is serving at the time. The release named in the footer
           is the feed entry that started the build; it is shown for information and is not checked against the content.</li>
-        <li>Only SNOMED CT codes are indexed. Codes that a ValueSet draws from other code systems are counted in its
-          size but cannot be looked up.</li>
+        <li>Every code in a harvested set is indexed, whatever its code system, and each result names the code system.
+          A code is looked up exactly as written, including upper and lower case. Where the same code exists in more
+          than one code system, each is listed.</li>
         <li>Map, language and association reference sets, and ValueSets from other publishers such as HL7 Australia,
           are not included.</li>
         <li>A concept that is in no harvested set is not in the index, so the site cannot tell a valid concept with
@@ -57,10 +58,11 @@
           only in its final number, such as <code>australian-vaccine-1</code> and <code>australian-vaccine-2</code>.
           The highest number is the current version. A later version that was not harvested is not known to this
           site, and older minor versions of the same URL are not listed.</li>
-        <li>Subset lookup searches the SNOMED CT members of one set, as harvested. A text search matches the start of
-          words in the display term only, not synonyms.</li>
-        <li>Name suggestions come live from the terminology server, so they can include concepts that are in no
-          harvested set, and they stop working if that server is unavailable. Lookup by identifier is unaffected.</li>
+        <li>Subset lookup searches the members of one set, as harvested. A text search matches the start of a code, or
+          the start of words in the display term only, not synonyms.</li>
+        <li>Name suggestions come live from the terminology server. They cover all of SNOMED CT-AU, so they can include
+          concepts that are in no harvested set, and the codes from other code systems that are in a harvested
+          ValueSet. They stop working if that server is unavailable. Lookup by identifier is unaffected.</li>
       </ul>
 
       <h2>Sets that could not be expanded</h2>

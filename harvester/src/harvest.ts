@@ -149,7 +149,13 @@ async function pool<T>(items: T[], size: number, worker: (item: T) => Promise<vo
 }
 
 const toMembers = (contains: Contains[]): Member[] =>
-  contains.filter((c) => c.system === SCT).map((c) => [c.code!, c.display ?? '', c.inactive ? 1 : 0]);
+  contains.map((c) => {
+    const member: Member = [c.code!, c.display ?? '', c.inactive ? 1 : 0];
+    if (c.system !== SCT) member.push(c.system ?? '');
+    return member;
+  });
+
+const sctCount = (members: Member[]): number => members.filter((m) => m[3] === undefined).length;
 
 function describe(err: unknown): string {
   if (err instanceof HttpError) {
@@ -241,8 +247,8 @@ export async function harvest(opts: HarvestOptions): Promise<HarvestManifest> {
       }
       results[k] =
         job.kind === 'refset'
-          ? { k, kind: 'refset', id: job.id, title, total, sct: members.length }
-          : { k, kind: 'valueset', url: job.vs.url, version: job.vs.version, title, status: job.vs.status, total, sct: members.length };
+          ? { k, kind: 'refset', id: job.id, title, total, sct: sctCount(members) }
+          : { k, kind: 'valueset', url: job.vs.url, version: job.vs.version, title, status: job.vs.status, total, sct: sctCount(members) };
       if (!dryRun) await writeFile(join(membersDir, `${k}.json`), JSON.stringify(members));
       log(`  ${job.kind} ${job.kind === 'refset' ? job.id : job.vs.url}: ${total}`);
     },

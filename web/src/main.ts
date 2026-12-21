@@ -1,7 +1,7 @@
-// Membership lookup page (L1 to L9): which sets contain one concept.
+// Membership lookup page (L1 to L9): which sets contain one code.
 import type { SetRecord } from '../../harvester/src/model.ts';
 import { validateSctid } from '../../harvester/src/sctid.ts';
-import { formatDate, formatNumber, loadSets, lookup, subsetHref, type LookupResult } from './data.ts';
+import { formatDate, formatNumber, isSct, loadSets, lookup, subsetHref, type LookupResult, type Match } from './data.ts';
 import { toCsv, toJson } from './export.ts';
 import { h, renderShell } from './shell.ts';
 import { attachSuggest } from './suggest.ts';
@@ -11,8 +11,9 @@ import { versionNote } from './versionNote.ts';
 
 renderShell(TOOLS[0]!.route);
 
-/** The last concept looked up in this tab, restored when the user returns to the page. */
+/** The last code looked up in this tab, restored when the user returns to the page. */
 const REMEMBER_KEY = 'membership.code';
+const MAX_CODE_LENGTH = 100;
 
 const form = document.getElementById('lookup-form') as HTMLFormElement;
 const input = document.getElementById('code') as HTMLInputElement;
@@ -38,97 +39,135 @@ function clearError(): void {
 }
 
 const subsetLink = (s: SetRecord) => h('a', { href: subsetHref(s), title: 'Search within this subset' }, s.title);
+const fileSlug = (code: string) => code.replace(/[^A-Za-z0-9._-]+/g, '-');
 
-function render(r: LookupResult): void {
-  const { meta } = r;
-  if (!r.entry) {
-    const message =
-      `Not in any of the ${plural(meta.counts.refsets, 'refset', 'refsets')} and ` +
-      `${plural(meta.counts.valuesets, 'ValueSet', 'ValueSets')} harvested on ${formatDate(meta.harvestedAt)}.`;
-    resultsEl.replaceChildren(
-      h('h2', {}, h('span', { class: 'sctid' }, r.sctid)),
-      h('p', { class: 'notice' }, message),
-      h('p', {}, 'This site only knows concepts that belong to at least one set. ', external(shrimpUrl(r.sctid), 'Check that this concept exists in Shrimp'), '.'),
-    );
-    statusEl.textContent = `${r.sctid}: ${message}`;
-    return;
-  }
-
-  const active = r.entry.a === 1;
-  const summary = `Found in ${plural(r.refsets.length, 'refset', 'refsets')} and ${plural(r.valuesets.length, 'ValueSet', 'ValueSets')}.`;
-  const copy = button('Copy link', async () => {
-    await navigator.clipboard.writeText(location.href);
-    copy.textContent = 'Link copied';
-    setTimeout(() => (copy.textContent = 'Copy link'), 2000);
-  });
-
-  resultsEl.replaceChildren(
-    h('h2', {}, h('span', { id: 'concept-pt' }, r.entry.pt || '(no display term)'), ' ', h('span', { class: 'sctid' }, r.sctid)),
+/** One code in one code system. `first` carries the ids the page is known by; later ones repeat the layout. */
+function renderMatch(r: LookupResult, m: Match, first: boolean): Node[] {
+  const active = m.entry.a === 1;
+  const sct = isSct(m.system);
+  const id = (name: string) => (first ? { id: name } : {});
+  const exported = { match: m, versions: r.versions, meta: r.meta };
+  const name = `membership-${fileSlug(m.code)}${first ? '' : `-${fileSlug(m.system.replace(/^.*[/:]/, ''))}`}`;
+  return [
+    h('h2', {}, h('span', { ...id('concept-pt') }, m.entry.pt || '(no display term)'), ' ', h('span', { class: 'sctid' }, m.code)),
     h(
       'p',
       { class: 'concept-meta' },
-      h('span', { id: 'concept-status', class: `badge ${active ? 'active' : 'inactive'}` }, active ? 'Active' : 'Inactive'),
+      h('span', { ...id('concept-status'), class: `badge ${active ? 'active' : 'inactive'}` }, active ? 'Active' : 'Inactive'),
       ' ',
-      external(shrimpUrl(r.sctid), 'View concept in Shrimp'),
+      h('span', { class: 'system' }, 'Code system ', h('code', { ...id('concept-system') }, m.system)),
+      ...(sct ? [' ', external(shrimpUrl(m.code), 'View concept in Shrimp')] : []),
     ),
     ...(active
       ? []
-      : [h('p', { class: 'banner', id: 'inactive-banner' }, h('strong', {}, 'This concept is inactive.'), ' Its memberships are still listed below.')]),
-    h('p', { id: 'summary' }, summary),
+      : [h('p', { class: 'banner', ...id('inactive-banner') }, h('strong', {}, 'This concept is inactive.'), ' Its memberships are still listed below.')]),
+    h('p', { ...id('summary') }, summaryOf(m)),
 
-    h('h3', {}, `Refsets (${formatNumber(r.refsets.length)})`),
-    r.refsets.length
+    h('h3', {}, `Refsets (${formatNumber(m.refsets.length)})`),
+    m.refsets.length
       ? table(
           'Reference sets containing this concept',
           ['Name', 'SCTID', 'Members'],
-          r.refsets.map((s) => [subsetLink(s), external(shrimpUrl(s.id!), s.id!), formatNumber(s.total)]),
+          m.refsets.map((s) => [subsetLink(s), external(shrimpUrl(s.id!), s.id!), formatNumber(s.total)]),
         )
       : h('p', { class: 'none' }, 'Not in any harvested refset.'),
 
-    h('h3', {}, `ValueSets (${formatNumber(r.valuesets.length)})`),
-    r.valuesets.length
+    h('h3', {}, `ValueSets (${formatNumber(m.valuesets.length)})`),
+    m.valuesets.length
       ? table(
           'NCTS ValueSets containing this concept',
           ['Title', 'Canonical URL', 'Version', 'Version Note', 'Status', 'Expansion size'],
-          r.valuesets.map((s) => [subsetLink(s), h('code', {}, s.url!), s.version ?? '', versionNote(s, r.versions.get(s.k)), s.status ?? '', formatNumber(s.total)]),
+          m.valuesets.map((s) => [subsetLink(s), h('code', {}, s.url!), s.version ?? '', versionNote(s, r.versions.get(s.k)), s.status ?? '', formatNumber(s.total)]),
         )
       : h('p', { class: 'none' }, 'Not in any harvested ValueSet.'),
 
     h(
       'div',
       { class: 'actions' },
-      button('Download CSV', () => download(`membership-${r.sctid}.csv`, 'text/csv;charset=utf-8', toCsv(r))),
-      button('Download JSON', () => download(`membership-${r.sctid}.json`, 'application/json', toJson(r))),
-      copy,
+      button('Download CSV', () => download(`${name}.csv`, 'text/csv;charset=utf-8', toCsv(exported))),
+      button('Download JSON', () => download(`${name}.json`, 'application/json', toJson(exported))),
     ),
+  ];
+}
+
+const summaryOf = (m: Match) => `Found in ${plural(m.refsets.length, 'refset', 'refsets')} and ${plural(m.valuesets.length, 'ValueSet', 'ValueSets')}.`;
+
+function render(r: LookupResult): void {
+  const copy = button('Copy link', async () => {
+    await navigator.clipboard.writeText(location.href);
+    copy.textContent = 'Link copied';
+    setTimeout(() => (copy.textContent = 'Copy link'), 2000);
+  });
+  const several = r.matches.length > 1;
+  resultsEl.replaceChildren(
+    ...(several ? [h('p', { class: 'notice', id: 'several' }, `The code ${r.code} exists in ${r.matches.length} code systems. Each is listed below.`)] : []),
+    ...r.matches.flatMap((m, i) => [...(i ? [h('hr', {})] : []), ...renderMatch(r, m, i === 0)]),
+    h('div', { class: 'actions' }, copy),
   );
-  statusEl.textContent = `${r.entry.pt}, ${active ? 'active' : 'inactive'}. ${summary}`;
+  const m = r.matches[0]!;
+  statusEl.textContent = several
+    ? `${r.code} exists in ${r.matches.length} code systems.`
+    : `${m.entry.pt}, ${m.entry.a === 1 ? 'active' : 'inactive'}. ${summaryOf(m)}`;
+}
+
+/** A well-formed SCTID that is in no harvested set (L6). */
+function renderUnknownSctid(r: LookupResult): void {
+  const { meta } = r;
+  const message =
+    `Not in any of the ${plural(meta.counts.refsets, 'refset', 'refsets')} and ` +
+    `${plural(meta.counts.valuesets, 'ValueSet', 'ValueSets')} harvested on ${formatDate(meta.harvestedAt)}.`;
+  resultsEl.replaceChildren(
+    h('h2', {}, h('span', { class: 'sctid' }, r.code)),
+    h('p', { class: 'notice' }, message),
+    h('p', {}, 'This site only knows codes that belong to at least one set. ', external(shrimpUrl(r.code), 'Check that this concept exists in Shrimp'), '.'),
+  );
+  statusEl.textContent = `${r.code}: ${message}`;
 }
 
 let current = 0;
 type History = 'push' | 'replace' | 'none';
 
 async function run(raw: string, history_: History): Promise<void> {
-  const v = validateSctid(raw);
-  if (!v.ok) {
-    showError(v.error === 'not-digits' ? `${v.message} To search by name, type at least 3 letters and pick a concept from the list.` : v.message);
+  // Digits may be typed or pasted with spaces; any other code is taken as written.
+  const code = /^[\d\s]+$/.test(raw) ? raw.replace(/\s+/g, '') : raw.trim();
+  if (code === '') {
+    showError('Enter an SCTID or another code. To search by name, type at least 3 letters and pick a concept from the list.');
+    return;
+  }
+  if (code.length > MAX_CODE_LENGTH) {
+    showError(`A code can be at most ${MAX_CODE_LENGTH} characters.`);
     return;
   }
   clearError();
-  input.value = v.sctid;
-  remembered.set(REMEMBER_KEY, v.sctid);
-  const url = new URL(location.href);
-  if (history_ !== 'none' && url.searchParams.get('code') !== v.sctid) {
-    url.searchParams.set('code', v.sctid);
-    if (history_ === 'push') history.pushState(null, '', url);
-    else history.replaceState(null, '', url);
-  }
+  input.value = code;
   const token = ++current;
   statusEl.textContent = 'Looking up…';
   resultsEl.setAttribute('aria-busy', 'true');
   try {
-    const result = await lookup(v.sctid);
-    if (token === current) render(result);
+    const result = await lookup(code);
+    if (token !== current) return;
+    if (result.matches.length === 0) {
+      // Not a known code. Digits are most likely a mistyped SCTID, so say what is wrong with it.
+      const v = /^\d+$/.test(code) ? validateSctid(code) : undefined;
+      if (!v?.ok) {
+        remembered.clear(REMEMBER_KEY);
+        showError(
+          v
+            ? `${code} is not a code in any harvested set, and is not a valid SCTID. ${v.message}`
+            : `“${code}” is not a code in any harvested set. To search by name, type at least 3 letters and pick a concept from the list.`,
+        );
+        return;
+      }
+    }
+    remembered.set(REMEMBER_KEY, code);
+    const url = new URL(location.href);
+    if (history_ !== 'none' && url.searchParams.get('code') !== code) {
+      url.searchParams.set('code', code);
+      if (history_ === 'push') history.pushState(null, '', url);
+      else history.replaceState(null, '', url);
+    }
+    if (result.matches.length) render(result);
+    else renderUnknownSctid(result);
   } catch (err) {
     if (token === current) {
       resultsEl.replaceChildren(h('p', { class: 'error', role: 'alert' }, `The lookup failed: ${err instanceof Error ? err.message : String(err)}. Try again.`));
@@ -145,6 +184,7 @@ function reset(): void {
   input.value = '';
   clearError();
   resultsEl.replaceChildren();
+  resultsEl.removeAttribute('aria-busy');
   statusEl.textContent = '';
   remembered.clear(REMEMBER_KEY);
 }

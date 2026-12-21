@@ -2,7 +2,7 @@
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import type { HarvestManifest, IndexEntry, Member, Meta, Shard, Trigger } from './model.ts';
+import { SCT_SYSTEM, type HarvestManifest, type IndexEntry, type Member, type Meta, type Shard, type Trigger } from './model.ts';
 import { allShards } from './shard.ts';
 
 /** Same result as shardOf() in shard.ts, but synchronous for bulk use in Node. */
@@ -17,6 +17,9 @@ export interface BuildIndexOptions {
 export async function buildIndex({ workDir, outDir, trigger }: BuildIndexOptions): Promise<Meta & { bytes: number }> {
   const manifest = JSON.parse(await readFile(join(workDir, 'harvest.json'), 'utf8')) as HarvestManifest;
   const index = new Map<string, IndexEntry>();
+  /** Index key to code; the key carries the code system when it is not SNOMED CT. */
+  const codes = new Map<string, string>();
+  const systems = new Set<string>();
   let memberships = 0;
 
   await rm(outDir, { recursive: true, force: true });
@@ -29,9 +32,14 @@ export async function buildIndex({ workDir, outDir, trigger }: BuildIndexOptions
     // The member list of each set, as harvested, for the Subset lookup page.
     await writeFile(join(outDir, 'sets', `${set.k}.json`), raw);
     const members = JSON.parse(raw) as Member[];
-    for (const [code, display, inactive] of members) {
-      let entry = index.get(code);
-      if (!entry) index.set(code, (entry = { pt: display, a: 1, s: [] }));
+    for (const [code, display, inactive, system] of members) {
+      const key = system === undefined ? code : `${system}|${code}`;
+      let entry = index.get(key);
+      if (!entry) {
+        index.set(key, (entry = system === undefined ? { pt: display, a: 1, s: [] } : { pt: display, a: 1, s: [], y: system }));
+        codes.set(key, code);
+        if (system !== undefined) systems.add(system);
+      }
       if (!entry.pt) entry.pt = display;
       if (inactive) entry.a = 0;
       entry.s.push(set.k);
@@ -40,7 +48,12 @@ export async function buildIndex({ workDir, outDir, trigger }: BuildIndexOptions
   }
 
   const shards = new Map<string, Shard>(allShards().map((s) => [s, {}]));
-  for (const [code, entry] of index) shards.get(shardOfSync(code))![code] = entry;
+  for (const [key, entry] of index) {
+    const code = codes.get(key)!;
+    const shard = shards.get(shardOfSync(code))!;
+    const seen = Object.hasOwn(shard, code) ? shard[code] : undefined;
+    shard[code] = seen === undefined ? entry : Array.isArray(seen) ? [...seen, entry] : [seen, entry];
+  }
 
   for (const [name, shard] of shards) await writeFile(join(outDir, 'index', `${name}.json`), JSON.stringify(shard));
   await writeFile(join(outDir, 'sets.json'), JSON.stringify(manifest.sets));
@@ -57,6 +70,7 @@ export async function buildIndex({ workDir, outDir, trigger }: BuildIndexOptions
       memberships,
     },
     failures: manifest.failures,
+    systems: [SCT_SYSTEM, ...[...systems].sort()],
   };
   await writeFile(join(outDir, 'meta.json'), JSON.stringify(meta, null, 1));
   return { ...meta, bytes: await dirSize(outDir) };

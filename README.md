@@ -29,8 +29,15 @@ FHIR terminology server ──$expand──▶ harvest ──▶ build index ─
   retried with exponential backoff that honours `Retry-After`.
 - **Index.** `data/meta.json`, `data/sets.json` and 256 shards `data/index/<xx>.json`, where `<xx>` is the
   first two hex characters of SHA-1(SCTID). The page fetches `sets.json` and one shard per lookup.
-  `data/sets/<k>.json` holds each set's SNOMED CT members (`[code, display, inactive]`) for the Subset
+  `data/sets/<k>.json` holds each set's members (`[code, display, inactive, system]`) for the Subset
   lookup page, which fetches one such file when a subset is pinned.
+- **Code systems.** Codes from every code system are harvested and indexed. The code system URI is stored
+  with each member and index entry, except where it is `http://snomed.info/sct`: that is the default and
+  is left out, which keeps the data about a third smaller. A shard maps a code to one entry, or to a list
+  of entries when the same code exists in more than one code system. `meta.json` lists the code systems.
+- **Type-ahead.** The only run-time call to the terminology server. One `$expand` POST with a `filter`
+  searches all of SNOMED CT-AU together with every harvested ValueSet that holds codes from another code
+  system, so the server ranks them in one list.
 - **Version Note.** ValueSets whose canonical URLs differ only in the final number are generations of one
   set. The highest is "Current version"; the others say "Later version exists". This is derived in the
   browser from `sets.json` (`harvester/src/versions.ts`).
